@@ -1,0 +1,673 @@
+2026-12-11 00:31:41 | fedgnn | INFO | logging initialised | level=INFO | file=results\NB_FedGCN_L2_GCN_b\run.log
+2026-12-11 00:31:41 | fedgnn.main | INFO | ======================================================================
+2026-12-11 00:31:41 | fedgnn.main | INFO | starting FedGNN-Fraud v5.0.0
+2026-12-11 00:31:41 | fedgnn.main | INFO | config: configs\e4_NB_main.yaml
+2026-12-11 00:31:41 | fedgnn.main | INFO | output: results\NB_FedGCN_L2_GCN_b
+2026-12-11 00:31:41 | fedgnn.main | INFO | artifacts: results\NB_FedGCN_L2_GCN_b\artifacts.json
+2026-12-11 00:31:41 | fedgnn.main | INFO | ======================================================================
+2026-12-11 00:31:41 | fedgnn.main | INFO | torch threads = 8
+2026-12-11 00:31:41 | fedgnn.main | INFO | experiment matrix: 4 variants × 20 seed = 80 runs in total.
+2026-12-11 00:31:41 | fedgnn.main | INFO | shard: seeds=[45, 46] variants=['FedGCN_L2_GCN']
+2026-12-11 00:31:41 | fedgnn.utils.common | INFO | file results\NB_FedGCN_L2_GCN_b\artifacts.json does not exist — starting from the default state.
+2026-12-11 00:31:41 | fedgnn.train | INFO | config_hash=091274f7d924 | code_hash=cadb5fed7108 | env={'python': '3.14.6', 'torch': '2.14.1+cpu', 'cuda_available': False, 'deterministic_algorithms': False, 'torch_geometric': '2.8.1', 'cpu': 'Intel64 Family 6 Model 198 Stepping 2, GenuineIntel'}
+2026-12-11 00:31:41 | fedgnn.train | INFO | start state: 0/2 runs already completed (resume by default).
+2026-12-11 00:31:41 | fedgnn.data.elliptic | INFO | AMLworld graph loaded: DATA_DIR/aml_graph/aml_hi_small_graph.pt | N=2,479,362 | E=4,641,654
+2026-12-11 00:31:41 | fedgnn.train | INFO | global data ready: N=2,479,362 | E=4,641,654 | F=27
+2026-12-11 00:31:41 | fedgnn.train | INFO | starting run: FedGCN_L2_GCN__seed45 (1/2)
+2026-12-11 00:31:41 | fedgnn.data.partition | INFO | partitioning started | scheme=aml_bank | num_clients=10 | seed=45 (repartition_per_seed=True)
+2026-12-11 00:31:41 | fedgnn.data.partition | INFO | client assignment is valid (attempt 0).
+2026-12-11 00:31:42 | fedgnn.data.partition | INFO | partition 'aml_bank': edge_retention=0.115 | imbalance=0.000 | avg_degree_overall=0.432
+2026-12-11 00:31:43 | fedgnn.data.federated_dataset | INFO | client 0: n_nodes=247937 | n_edges=46846 | n_train=153438 | n_pos_train=430 | n_boundary=218455
+2026-12-11 00:31:45 | fedgnn.data.federated_dataset | INFO | client 1: n_nodes=247937 | n_edges=52010 | n_train=153388 | n_pos_train=382 | n_boundary=217690
+2026-12-11 00:31:46 | fedgnn.data.federated_dataset | INFO | client 2: n_nodes=247936 | n_edges=48628 | n_train=153409 | n_pos_train=382 | n_boundary=217056
+2026-12-11 00:31:48 | fedgnn.data.federated_dataset | INFO | client 3: n_nodes=247936 | n_edges=44942 | n_train=153496 | n_pos_train=360 | n_boundary=218277
+2026-12-11 00:31:49 | fedgnn.data.federated_dataset | INFO | client 4: n_nodes=247936 | n_edges=48720 | n_train=153433 | n_pos_train=380 | n_boundary=218376
+2026-12-11 00:31:51 | fedgnn.data.federated_dataset | INFO | client 5: n_nodes=247936 | n_edges=52924 | n_train=153512 | n_pos_train=376 | n_boundary=217234
+2026-12-11 00:31:52 | fedgnn.data.federated_dataset | INFO | client 6: n_nodes=247936 | n_edges=48128 | n_train=153330 | n_pos_train=381 | n_boundary=217983
+2026-12-11 00:31:54 | fedgnn.data.federated_dataset | INFO | client 7: n_nodes=247936 | n_edges=97122 | n_train=153416 | n_pos_train=506 | n_boundary=208636
+2026-12-11 00:31:55 | fedgnn.data.federated_dataset | INFO | client 8: n_nodes=247936 | n_edges=47254 | n_train=153472 | n_pos_train=408 | n_boundary=217920
+2026-12-11 00:31:57 | fedgnn.data.federated_dataset | INFO | client 9: n_nodes=247936 | n_edges=48544 | n_train=153517 | n_pos_train=398 | n_boundary=217657
+2026-12-11 00:31:57 | fedgnn.data.federated_dataset | INFO | federated dataset built: 10 active clients | total boundary nodes (counted repeatedly across clients)=2169284
+2026-12-11 00:32:00 | fedgnn.fed.fedgcn | INFO | FedGCN L=2: received nodes per client [901691, 886897, 882323, 901940, 885203, 869989, 879239, 1002287, 885341, 879528]
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:32:00 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 00:34:54 | fedgnn.fed.server | INFO | server | round 1/300 | train_loss=0.4644 | val_ap=0.0081 | best_val_ap=0.0081 @ round 1 | patience=0/20 | converged=False
+2026-12-11 00:38:02 | fedgnn.fed.server | INFO | server | round 2/300 | train_loss=0.3723 | val_ap=0.0230 | best_val_ap=0.0230 @ round 2 | patience=0/20 | converged=False
+2026-12-11 00:41:09 | fedgnn.fed.server | INFO | server | round 3/300 | train_loss=0.3389 | val_ap=0.0519 | best_val_ap=0.0519 @ round 3 | patience=0/20 | converged=False
+2026-12-11 00:44:07 | fedgnn.fed.server | INFO | server | round 4/300 | train_loss=0.3144 | val_ap=0.0591 | best_val_ap=0.0591 @ round 4 | patience=0/20 | converged=False
+2026-12-11 00:47:01 | fedgnn.fed.server | INFO | server | round 5/300 | train_loss=0.2938 | val_ap=0.0588 | best_val_ap=0.0591 @ round 4 | patience=1/20 | converged=False
+2026-12-11 00:49:56 | fedgnn.fed.server | INFO | server | round 6/300 | train_loss=0.2774 | val_ap=0.0619 | best_val_ap=0.0619 @ round 6 | patience=0/20 | converged=False
+2026-12-11 00:52:45 | fedgnn.fed.server | INFO | server | round 7/300 | train_loss=0.2679 | val_ap=0.0693 | best_val_ap=0.0693 @ round 7 | patience=0/20 | converged=False
+2026-12-11 00:55:34 | fedgnn.fed.server | INFO | server | round 8/300 | train_loss=0.2596 | val_ap=0.0769 | best_val_ap=0.0769 @ round 8 | patience=0/20 | converged=False
+2026-12-11 00:58:27 | fedgnn.fed.server | INFO | server | round 9/300 | train_loss=0.2530 | val_ap=0.0839 | best_val_ap=0.0839 @ round 9 | patience=0/20 | converged=False
+2026-12-11 01:01:13 | fedgnn.fed.server | INFO | server | round 10/300 | train_loss=0.2481 | val_ap=0.0902 | best_val_ap=0.0902 @ round 10 | patience=0/20 | converged=False
+2026-12-11 01:04:01 | fedgnn.fed.server | INFO | server | round 11/300 | train_loss=0.2415 | val_ap=0.0984 | best_val_ap=0.0984 @ round 11 | patience=0/20 | converged=False
+2026-12-11 01:06:52 | fedgnn.fed.server | INFO | server | round 12/300 | train_loss=0.2393 | val_ap=0.1034 | best_val_ap=0.1034 @ round 12 | patience=0/20 | converged=False
+2026-12-11 01:09:41 | fedgnn.fed.server | INFO | server | round 13/300 | train_loss=0.2358 | val_ap=0.1088 | best_val_ap=0.1088 @ round 13 | patience=0/20 | converged=False
+2026-12-11 01:12:31 | fedgnn.fed.server | INFO | server | round 14/300 | train_loss=0.2345 | val_ap=0.1152 | best_val_ap=0.1152 @ round 14 | patience=0/20 | converged=False
+2026-12-11 01:15:27 | fedgnn.fed.server | INFO | server | round 15/300 | train_loss=0.2313 | val_ap=0.1212 | best_val_ap=0.1212 @ round 15 | patience=0/20 | converged=False
+2026-12-11 01:18:20 | fedgnn.fed.server | INFO | server | round 16/300 | train_loss=0.2284 | val_ap=0.1297 | best_val_ap=0.1297 @ round 16 | patience=0/20 | converged=False
+2026-12-11 01:21:17 | fedgnn.fed.server | INFO | server | round 17/300 | train_loss=0.2264 | val_ap=0.1337 | best_val_ap=0.1337 @ round 17 | patience=0/20 | converged=False
+2026-12-11 01:24:04 | fedgnn.fed.server | INFO | server | round 18/300 | train_loss=0.2251 | val_ap=0.1379 | best_val_ap=0.1379 @ round 18 | patience=0/20 | converged=False
+2026-12-11 01:27:00 | fedgnn.fed.server | INFO | server | round 19/300 | train_loss=0.2244 | val_ap=0.1433 | best_val_ap=0.1433 @ round 19 | patience=0/20 | converged=False
+2026-12-11 01:30:04 | fedgnn.fed.server | INFO | server | round 20/300 | train_loss=0.2214 | val_ap=0.1492 | best_val_ap=0.1492 @ round 20 | patience=0/20 | converged=False
+2026-12-11 01:33:01 | fedgnn.fed.server | INFO | server | round 21/300 | train_loss=0.2220 | val_ap=0.1518 | best_val_ap=0.1518 @ round 21 | patience=0/20 | converged=False
+2026-12-11 01:35:51 | fedgnn.fed.server | INFO | server | round 22/300 | train_loss=0.2199 | val_ap=0.1573 | best_val_ap=0.1573 @ round 22 | patience=0/20 | converged=False
+2026-12-11 01:38:40 | fedgnn.fed.server | INFO | server | round 23/300 | train_loss=0.2168 | val_ap=0.1628 | best_val_ap=0.1628 @ round 23 | patience=0/20 | converged=False
+2026-12-11 01:41:29 | fedgnn.fed.server | INFO | server | round 24/300 | train_loss=0.2161 | val_ap=0.1679 | best_val_ap=0.1679 @ round 24 | patience=0/20 | converged=False
+2026-12-11 01:44:20 | fedgnn.fed.server | INFO | server | round 25/300 | train_loss=0.2166 | val_ap=0.1710 | best_val_ap=0.1710 @ round 25 | patience=0/20 | converged=False
+2026-12-11 01:47:12 | fedgnn.fed.server | INFO | server | round 26/300 | train_loss=0.2121 | val_ap=0.1767 | best_val_ap=0.1767 @ round 26 | patience=0/20 | converged=False
+2026-12-11 01:49:59 | fedgnn.fed.server | INFO | server | round 27/300 | train_loss=0.2138 | val_ap=0.1818 | best_val_ap=0.1818 @ round 27 | patience=0/20 | converged=False
+2026-12-11 01:52:54 | fedgnn.fed.server | INFO | server | round 28/300 | train_loss=0.2113 | val_ap=0.1852 | best_val_ap=0.1852 @ round 28 | patience=0/20 | converged=False
+2026-12-11 01:55:54 | fedgnn.fed.server | INFO | server | round 29/300 | train_loss=0.2100 | val_ap=0.1909 | best_val_ap=0.1909 @ round 29 | patience=0/20 | converged=False
+2026-12-11 01:58:57 | fedgnn.fed.server | INFO | server | round 30/300 | train_loss=0.2099 | val_ap=0.1938 | best_val_ap=0.1938 @ round 30 | patience=0/20 | converged=False
+2026-12-11 02:01:56 | fedgnn.fed.server | INFO | server | round 31/300 | train_loss=0.2079 | val_ap=0.1994 | best_val_ap=0.1994 @ round 31 | patience=0/20 | converged=False
+2026-12-11 02:04:56 | fedgnn.fed.server | INFO | server | round 32/300 | train_loss=0.2071 | val_ap=0.2004 | best_val_ap=0.2004 @ round 32 | patience=0/20 | converged=False
+2026-12-11 02:07:58 | fedgnn.fed.server | INFO | server | round 33/300 | train_loss=0.2061 | val_ap=0.2064 | best_val_ap=0.2064 @ round 33 | patience=0/20 | converged=False
+2026-12-11 02:10:57 | fedgnn.fed.server | INFO | server | round 34/300 | train_loss=0.2050 | val_ap=0.2092 | best_val_ap=0.2092 @ round 34 | patience=0/20 | converged=False
+2026-12-11 02:13:58 | fedgnn.fed.server | INFO | server | round 35/300 | train_loss=0.2044 | val_ap=0.2135 | best_val_ap=0.2135 @ round 35 | patience=0/20 | converged=False
+2026-12-11 02:16:55 | fedgnn.fed.server | INFO | server | round 36/300 | train_loss=0.2040 | val_ap=0.2148 | best_val_ap=0.2148 @ round 36 | patience=0/20 | converged=False
+2026-12-11 02:19:53 | fedgnn.fed.server | INFO | server | round 37/300 | train_loss=0.2033 | val_ap=0.2202 | best_val_ap=0.2202 @ round 37 | patience=0/20 | converged=False
+2026-12-11 02:22:51 | fedgnn.fed.server | INFO | server | round 38/300 | train_loss=0.2020 | val_ap=0.2230 | best_val_ap=0.2230 @ round 38 | patience=0/20 | converged=False
+2026-12-11 02:25:49 | fedgnn.fed.server | INFO | server | round 39/300 | train_loss=0.2007 | val_ap=0.2267 | best_val_ap=0.2267 @ round 39 | patience=0/20 | converged=False
+2026-12-11 02:28:47 | fedgnn.fed.server | INFO | server | round 40/300 | train_loss=0.2004 | val_ap=0.2296 | best_val_ap=0.2296 @ round 40 | patience=0/20 | converged=False
+2026-12-11 02:31:44 | fedgnn.fed.server | INFO | server | round 41/300 | train_loss=0.2009 | val_ap=0.2320 | best_val_ap=0.2320 @ round 41 | patience=0/20 | converged=False
+2026-12-11 02:34:43 | fedgnn.fed.server | INFO | server | round 42/300 | train_loss=0.1994 | val_ap=0.2355 | best_val_ap=0.2355 @ round 42 | patience=0/20 | converged=False
+2026-12-11 02:37:42 | fedgnn.fed.server | INFO | server | round 43/300 | train_loss=0.1985 | val_ap=0.2379 | best_val_ap=0.2379 @ round 43 | patience=0/20 | converged=False
+2026-12-11 02:40:42 | fedgnn.fed.server | INFO | server | round 44/300 | train_loss=0.1983 | val_ap=0.2409 | best_val_ap=0.2409 @ round 44 | patience=0/20 | converged=False
+2026-12-11 02:43:39 | fedgnn.fed.server | INFO | server | round 45/300 | train_loss=0.1960 | val_ap=0.2430 | best_val_ap=0.2430 @ round 45 | patience=0/20 | converged=False
+2026-12-11 02:46:38 | fedgnn.fed.server | INFO | server | round 46/300 | train_loss=0.1954 | val_ap=0.2460 | best_val_ap=0.2460 @ round 46 | patience=0/20 | converged=False
+2026-12-11 02:49:38 | fedgnn.fed.server | INFO | server | round 47/300 | train_loss=0.1959 | val_ap=0.2501 | best_val_ap=0.2501 @ round 47 | patience=0/20 | converged=False
+2026-12-11 02:52:39 | fedgnn.fed.server | INFO | server | round 48/300 | train_loss=0.1950 | val_ap=0.2537 | best_val_ap=0.2537 @ round 48 | patience=0/20 | converged=False
+2026-12-11 02:55:48 | fedgnn.fed.server | INFO | server | round 49/300 | train_loss=0.1951 | val_ap=0.2542 | best_val_ap=0.2542 @ round 49 | patience=0/20 | converged=False
+2026-12-11 02:59:11 | fedgnn.fed.server | INFO | server | round 50/300 | train_loss=0.1941 | val_ap=0.2558 | best_val_ap=0.2558 @ round 50 | patience=0/20 | converged=False
+2026-12-11 03:02:29 | fedgnn.fed.server | INFO | server | round 51/300 | train_loss=0.1933 | val_ap=0.2574 | best_val_ap=0.2574 @ round 51 | patience=0/20 | converged=False
+2026-12-11 03:05:35 | fedgnn.fed.server | INFO | server | round 52/300 | train_loss=0.1927 | val_ap=0.2622 | best_val_ap=0.2622 @ round 52 | patience=0/20 | converged=False
+2026-12-11 03:08:38 | fedgnn.fed.server | INFO | server | round 53/300 | train_loss=0.1921 | val_ap=0.2632 | best_val_ap=0.2632 @ round 53 | patience=0/20 | converged=False
+2026-12-11 03:11:48 | fedgnn.fed.server | INFO | server | round 54/300 | train_loss=0.1911 | val_ap=0.2643 | best_val_ap=0.2643 @ round 54 | patience=0/20 | converged=False
+2026-12-11 03:14:51 | fedgnn.fed.server | INFO | server | round 55/300 | train_loss=0.1906 | val_ap=0.2671 | best_val_ap=0.2671 @ round 55 | patience=0/20 | converged=False
+2026-12-11 03:17:53 | fedgnn.fed.server | INFO | server | round 56/300 | train_loss=0.1912 | val_ap=0.2688 | best_val_ap=0.2688 @ round 56 | patience=0/20 | converged=False
+2026-12-11 03:20:55 | fedgnn.fed.server | INFO | server | round 57/300 | train_loss=0.1902 | val_ap=0.2701 | best_val_ap=0.2701 @ round 57 | patience=0/20 | converged=False
+2026-12-11 03:23:49 | fedgnn.fed.server | INFO | server | round 58/300 | train_loss=0.1900 | val_ap=0.2723 | best_val_ap=0.2723 @ round 58 | patience=0/20 | converged=False
+2026-12-11 03:26:39 | fedgnn.fed.server | INFO | server | round 59/300 | train_loss=0.1884 | val_ap=0.2725 | best_val_ap=0.2725 @ round 59 | patience=0/20 | converged=False
+2026-12-11 03:29:29 | fedgnn.fed.server | INFO | server | round 60/300 | train_loss=0.1899 | val_ap=0.2764 | best_val_ap=0.2764 @ round 60 | patience=0/20 | converged=False
+2026-12-11 03:32:22 | fedgnn.fed.server | INFO | server | round 61/300 | train_loss=0.1877 | val_ap=0.2740 | best_val_ap=0.2764 @ round 60 | patience=1/20 | converged=False
+2026-12-11 03:35:12 | fedgnn.fed.server | INFO | server | round 62/300 | train_loss=0.1884 | val_ap=0.2774 | best_val_ap=0.2774 @ round 62 | patience=0/20 | converged=False
+2026-12-11 03:38:03 | fedgnn.fed.server | INFO | server | round 63/300 | train_loss=0.1873 | val_ap=0.2784 | best_val_ap=0.2784 @ round 63 | patience=0/20 | converged=False
+2026-12-11 03:40:54 | fedgnn.fed.server | INFO | server | round 64/300 | train_loss=0.1872 | val_ap=0.2802 | best_val_ap=0.2802 @ round 64 | patience=0/20 | converged=False
+2026-12-11 03:43:41 | fedgnn.fed.server | INFO | server | round 65/300 | train_loss=0.1870 | val_ap=0.2808 | best_val_ap=0.2808 @ round 65 | patience=0/20 | converged=False
+2026-12-11 03:46:40 | fedgnn.fed.server | INFO | server | round 66/300 | train_loss=0.1865 | val_ap=0.2829 | best_val_ap=0.2829 @ round 66 | patience=0/20 | converged=False
+2026-12-11 03:49:32 | fedgnn.fed.server | INFO | server | round 67/300 | train_loss=0.1859 | val_ap=0.2839 | best_val_ap=0.2839 @ round 67 | patience=0/20 | converged=False
+2026-12-11 03:52:29 | fedgnn.fed.server | INFO | server | round 68/300 | train_loss=0.1869 | val_ap=0.2843 | best_val_ap=0.2843 @ round 68 | patience=0/20 | converged=False
+2026-12-11 03:55:28 | fedgnn.fed.server | INFO | server | round 69/300 | train_loss=0.1855 | val_ap=0.2854 | best_val_ap=0.2854 @ round 69 | patience=0/20 | converged=False
+2026-12-11 03:58:24 | fedgnn.fed.server | INFO | server | round 70/300 | train_loss=0.1847 | val_ap=0.2862 | best_val_ap=0.2862 @ round 70 | patience=0/20 | converged=False
+2026-12-11 04:01:17 | fedgnn.fed.server | INFO | server | round 71/300 | train_loss=0.1852 | val_ap=0.2872 | best_val_ap=0.2872 @ round 71 | patience=0/20 | converged=False
+2026-12-11 04:04:15 | fedgnn.fed.server | INFO | server | round 72/300 | train_loss=0.1851 | val_ap=0.2853 | best_val_ap=0.2872 @ round 71 | patience=1/20 | converged=False
+2026-12-11 04:07:04 | fedgnn.fed.server | INFO | server | round 73/300 | train_loss=0.1836 | val_ap=0.2894 | best_val_ap=0.2894 @ round 73 | patience=0/20 | converged=False
+2026-12-11 04:09:54 | fedgnn.fed.server | INFO | server | round 74/300 | train_loss=0.1833 | val_ap=0.2894 | best_val_ap=0.2894 @ round 73 | patience=1/20 | converged=False
+2026-12-11 04:12:40 | fedgnn.fed.server | INFO | server | round 75/300 | train_loss=0.1842 | val_ap=0.2906 | best_val_ap=0.2906 @ round 75 | patience=0/20 | converged=False
+2026-12-11 04:15:35 | fedgnn.fed.server | INFO | server | round 76/300 | train_loss=0.1830 | val_ap=0.2926 | best_val_ap=0.2926 @ round 76 | patience=0/20 | converged=False
+2026-12-11 04:18:39 | fedgnn.fed.server | INFO | server | round 77/300 | train_loss=0.1822 | val_ap=0.2926 | best_val_ap=0.2926 @ round 76 | patience=1/20 | converged=False
+2026-12-11 04:21:39 | fedgnn.fed.server | INFO | server | round 78/300 | train_loss=0.1830 | val_ap=0.2941 | best_val_ap=0.2941 @ round 78 | patience=0/20 | converged=False
+2026-12-11 04:24:35 | fedgnn.fed.server | INFO | server | round 79/300 | train_loss=0.1830 | val_ap=0.2935 | best_val_ap=0.2941 @ round 78 | patience=1/20 | converged=False
+2026-12-11 04:27:25 | fedgnn.fed.server | INFO | server | round 80/300 | train_loss=0.1816 | val_ap=0.2967 | best_val_ap=0.2967 @ round 80 | patience=0/20 | converged=False
+2026-12-11 04:30:29 | fedgnn.fed.server | INFO | server | round 81/300 | train_loss=0.1825 | val_ap=0.2970 | best_val_ap=0.2970 @ round 81 | patience=0/20 | converged=False
+2026-12-11 04:33:29 | fedgnn.fed.server | INFO | server | round 82/300 | train_loss=0.1815 | val_ap=0.2983 | best_val_ap=0.2983 @ round 82 | patience=0/20 | converged=False
+2026-12-11 04:36:35 | fedgnn.fed.server | INFO | server | round 83/300 | train_loss=0.1817 | val_ap=0.2984 | best_val_ap=0.2984 @ round 83 | patience=0/20 | converged=False
+2026-12-11 04:39:40 | fedgnn.fed.server | INFO | server | round 84/300 | train_loss=0.1811 | val_ap=0.2988 | best_val_ap=0.2988 @ round 84 | patience=0/20 | converged=False
+2026-12-11 04:42:25 | fedgnn.fed.server | INFO | server | round 85/300 | train_loss=0.1819 | val_ap=0.2995 | best_val_ap=0.2995 @ round 85 | patience=0/20 | converged=False
+2026-12-11 04:45:14 | fedgnn.fed.server | INFO | server | round 86/300 | train_loss=0.1808 | val_ap=0.3016 | best_val_ap=0.3016 @ round 86 | patience=0/20 | converged=False
+2026-12-11 04:48:05 | fedgnn.fed.server | INFO | server | round 87/300 | train_loss=0.1806 | val_ap=0.3005 | best_val_ap=0.3016 @ round 86 | patience=1/20 | converged=False
+2026-12-11 04:51:08 | fedgnn.fed.server | INFO | server | round 88/300 | train_loss=0.1796 | val_ap=0.3036 | best_val_ap=0.3036 @ round 88 | patience=0/20 | converged=False
+2026-12-11 04:54:06 | fedgnn.fed.server | INFO | server | round 89/300 | train_loss=0.1798 | val_ap=0.3044 | best_val_ap=0.3044 @ round 89 | patience=0/20 | converged=False
+2026-12-11 04:57:02 | fedgnn.fed.server | INFO | server | round 90/300 | train_loss=0.1798 | val_ap=0.3038 | best_val_ap=0.3044 @ round 89 | patience=1/20 | converged=False
+2026-12-11 04:59:55 | fedgnn.fed.server | INFO | server | round 91/300 | train_loss=0.1783 | val_ap=0.3056 | best_val_ap=0.3056 @ round 91 | patience=0/20 | converged=False
+2026-12-11 05:02:47 | fedgnn.fed.server | INFO | server | round 92/300 | train_loss=0.1791 | val_ap=0.3075 | best_val_ap=0.3075 @ round 92 | patience=0/20 | converged=False
+2026-12-11 05:05:40 | fedgnn.fed.server | INFO | server | round 93/300 | train_loss=0.1797 | val_ap=0.3079 | best_val_ap=0.3079 @ round 93 | patience=0/20 | converged=False
+2026-12-11 05:08:35 | fedgnn.fed.server | INFO | server | round 94/300 | train_loss=0.1784 | val_ap=0.3083 | best_val_ap=0.3083 @ round 94 | patience=0/20 | converged=False
+2026-12-11 05:11:30 | fedgnn.fed.server | INFO | server | round 95/300 | train_loss=0.1793 | val_ap=0.3086 | best_val_ap=0.3086 @ round 95 | patience=0/20 | converged=False
+2026-12-11 05:14:26 | fedgnn.fed.server | INFO | server | round 96/300 | train_loss=0.1788 | val_ap=0.3106 | best_val_ap=0.3106 @ round 96 | patience=0/20 | converged=False
+2026-12-11 05:17:35 | fedgnn.fed.server | INFO | server | round 97/300 | train_loss=0.1773 | val_ap=0.3115 | best_val_ap=0.3115 @ round 97 | patience=0/20 | converged=False
+2026-12-11 05:20:40 | fedgnn.fed.server | INFO | server | round 98/300 | train_loss=0.1777 | val_ap=0.3105 | best_val_ap=0.3115 @ round 97 | patience=1/20 | converged=False
+2026-12-11 05:23:39 | fedgnn.fed.server | INFO | server | round 99/300 | train_loss=0.1770 | val_ap=0.3116 | best_val_ap=0.3115 @ round 97 | patience=2/20 | converged=False
+2026-12-11 05:26:39 | fedgnn.fed.server | INFO | server | round 100/300 | train_loss=0.1765 | val_ap=0.3126 | best_val_ap=0.3126 @ round 100 | patience=0/20 | converged=False
+2026-12-11 05:29:27 | fedgnn.fed.server | INFO | server | round 101/300 | train_loss=0.1768 | val_ap=0.3120 | best_val_ap=0.3126 @ round 100 | patience=1/20 | converged=False
+2026-12-11 05:32:19 | fedgnn.fed.server | INFO | server | round 102/300 | train_loss=0.1772 | val_ap=0.3131 | best_val_ap=0.3131 @ round 102 | patience=0/20 | converged=False
+2026-12-11 05:35:09 | fedgnn.fed.server | INFO | server | round 103/300 | train_loss=0.1758 | val_ap=0.3138 | best_val_ap=0.3138 @ round 103 | patience=0/20 | converged=False
+2026-12-11 05:37:57 | fedgnn.fed.server | INFO | server | round 104/300 | train_loss=0.1756 | val_ap=0.3139 | best_val_ap=0.3139 @ round 104 | patience=0/20 | converged=False
+2026-12-11 05:40:47 | fedgnn.fed.server | INFO | server | round 105/300 | train_loss=0.1764 | val_ap=0.3168 | best_val_ap=0.3168 @ round 105 | patience=0/20 | converged=False
+2026-12-11 05:43:38 | fedgnn.fed.server | INFO | server | round 106/300 | train_loss=0.1762 | val_ap=0.3165 | best_val_ap=0.3168 @ round 105 | patience=1/20 | converged=False
+2026-12-11 05:46:27 | fedgnn.fed.server | INFO | server | round 107/300 | train_loss=0.1749 | val_ap=0.3164 | best_val_ap=0.3168 @ round 105 | patience=2/20 | converged=False
+2026-12-11 05:49:17 | fedgnn.fed.server | INFO | server | round 108/300 | train_loss=0.1750 | val_ap=0.3174 | best_val_ap=0.3174 @ round 108 | patience=0/20 | converged=False
+2026-12-11 05:52:09 | fedgnn.fed.server | INFO | server | round 109/300 | train_loss=0.1742 | val_ap=0.3182 | best_val_ap=0.3182 @ round 109 | patience=0/20 | converged=False
+2026-12-11 05:55:00 | fedgnn.fed.server | INFO | server | round 110/300 | train_loss=0.1743 | val_ap=0.3185 | best_val_ap=0.3185 @ round 110 | patience=0/20 | converged=False
+2026-12-11 05:57:50 | fedgnn.fed.server | INFO | server | round 111/300 | train_loss=0.1747 | val_ap=0.3189 | best_val_ap=0.3189 @ round 111 | patience=0/20 | converged=False
+2026-12-11 06:00:41 | fedgnn.fed.server | INFO | server | round 112/300 | train_loss=0.1736 | val_ap=0.3199 | best_val_ap=0.3199 @ round 112 | patience=0/20 | converged=False
+2026-12-11 06:03:33 | fedgnn.fed.server | INFO | server | round 113/300 | train_loss=0.1748 | val_ap=0.3204 | best_val_ap=0.3204 @ round 113 | patience=0/20 | converged=False
+2026-12-11 06:06:26 | fedgnn.fed.server | INFO | server | round 114/300 | train_loss=0.1737 | val_ap=0.3205 | best_val_ap=0.3205 @ round 114 | patience=0/20 | converged=False
+2026-12-11 06:09:15 | fedgnn.fed.server | INFO | server | round 115/300 | train_loss=0.1742 | val_ap=0.3215 | best_val_ap=0.3215 @ round 115 | patience=0/20 | converged=False
+2026-12-11 06:12:05 | fedgnn.fed.server | INFO | server | round 116/300 | train_loss=0.1734 | val_ap=0.3226 | best_val_ap=0.3226 @ round 116 | patience=0/20 | converged=False
+2026-12-11 06:14:54 | fedgnn.fed.server | INFO | server | round 117/300 | train_loss=0.1736 | val_ap=0.3214 | best_val_ap=0.3226 @ round 116 | patience=1/20 | converged=False
+2026-12-11 06:17:44 | fedgnn.fed.server | INFO | server | round 118/300 | train_loss=0.1736 | val_ap=0.3234 | best_val_ap=0.3234 @ round 118 | patience=0/20 | converged=False
+2026-12-11 06:20:33 | fedgnn.fed.server | INFO | server | round 119/300 | train_loss=0.1723 | val_ap=0.3232 | best_val_ap=0.3234 @ round 118 | patience=1/20 | converged=False
+2026-12-11 06:23:23 | fedgnn.fed.server | INFO | server | round 120/300 | train_loss=0.1734 | val_ap=0.3234 | best_val_ap=0.3234 @ round 118 | patience=2/20 | converged=False
+2026-12-11 06:26:11 | fedgnn.fed.server | INFO | server | round 121/300 | train_loss=0.1733 | val_ap=0.3249 | best_val_ap=0.3249 @ round 121 | patience=0/20 | converged=False
+2026-12-11 06:29:04 | fedgnn.fed.server | INFO | server | round 122/300 | train_loss=0.1731 | val_ap=0.3245 | best_val_ap=0.3249 @ round 121 | patience=1/20 | converged=False
+2026-12-11 06:31:55 | fedgnn.fed.server | INFO | server | round 123/300 | train_loss=0.1727 | val_ap=0.3243 | best_val_ap=0.3249 @ round 121 | patience=2/20 | converged=False
+2026-12-11 06:34:44 | fedgnn.fed.server | INFO | server | round 124/300 | train_loss=0.1730 | val_ap=0.3254 | best_val_ap=0.3254 @ round 124 | patience=0/20 | converged=False
+2026-12-11 06:37:36 | fedgnn.fed.server | INFO | server | round 125/300 | train_loss=0.1723 | val_ap=0.3260 | best_val_ap=0.3260 @ round 125 | patience=0/20 | converged=False
+2026-12-11 06:40:25 | fedgnn.fed.server | INFO | server | round 126/300 | train_loss=0.1728 | val_ap=0.3276 | best_val_ap=0.3276 @ round 126 | patience=0/20 | converged=False
+2026-12-11 06:43:15 | fedgnn.fed.server | INFO | server | round 127/300 | train_loss=0.1722 | val_ap=0.3259 | best_val_ap=0.3276 @ round 126 | patience=1/20 | converged=False
+2026-12-11 06:46:04 | fedgnn.fed.server | INFO | server | round 128/300 | train_loss=0.1711 | val_ap=0.3281 | best_val_ap=0.3281 @ round 128 | patience=0/20 | converged=False
+2026-12-11 06:48:54 | fedgnn.fed.server | INFO | server | round 129/300 | train_loss=0.1714 | val_ap=0.3267 | best_val_ap=0.3281 @ round 128 | patience=1/20 | converged=False
+2026-12-11 06:51:44 | fedgnn.fed.server | INFO | server | round 130/300 | train_loss=0.1709 | val_ap=0.3292 | best_val_ap=0.3292 @ round 130 | patience=0/20 | converged=False
+2026-12-11 06:54:32 | fedgnn.fed.server | INFO | server | round 131/300 | train_loss=0.1712 | val_ap=0.3297 | best_val_ap=0.3297 @ round 131 | patience=0/20 | converged=False
+2026-12-11 06:57:23 | fedgnn.fed.server | INFO | server | round 132/300 | train_loss=0.1714 | val_ap=0.3289 | best_val_ap=0.3297 @ round 131 | patience=1/20 | converged=False
+2026-12-11 07:00:14 | fedgnn.fed.server | INFO | server | round 133/300 | train_loss=0.1710 | val_ap=0.3311 | best_val_ap=0.3311 @ round 133 | patience=0/20 | converged=False
+2026-12-11 07:03:04 | fedgnn.fed.server | INFO | server | round 134/300 | train_loss=0.1702 | val_ap=0.3318 | best_val_ap=0.3318 @ round 134 | patience=0/20 | converged=False
+2026-12-11 07:05:52 | fedgnn.fed.server | INFO | server | round 135/300 | train_loss=0.1696 | val_ap=0.3332 | best_val_ap=0.3332 @ round 135 | patience=0/20 | converged=False
+2026-12-11 07:08:34 | fedgnn.fed.server | INFO | server | round 136/300 | train_loss=0.1702 | val_ap=0.3326 | best_val_ap=0.3332 @ round 135 | patience=1/20 | converged=False
+2026-12-11 07:11:14 | fedgnn.fed.server | INFO | server | round 137/300 | train_loss=0.1699 | val_ap=0.3315 | best_val_ap=0.3332 @ round 135 | patience=2/20 | converged=False
+2026-12-11 07:13:52 | fedgnn.fed.server | INFO | server | round 138/300 | train_loss=0.1700 | val_ap=0.3340 | best_val_ap=0.3340 @ round 138 | patience=0/20 | converged=False
+2026-12-11 07:16:31 | fedgnn.fed.server | INFO | server | round 139/300 | train_loss=0.1688 | val_ap=0.3324 | best_val_ap=0.3340 @ round 138 | patience=1/20 | converged=False
+2026-12-11 07:19:11 | fedgnn.fed.server | INFO | server | round 140/300 | train_loss=0.1692 | val_ap=0.3343 | best_val_ap=0.3343 @ round 140 | patience=0/20 | converged=False
+2026-12-11 07:21:49 | fedgnn.fed.server | INFO | server | round 141/300 | train_loss=0.1683 | val_ap=0.3335 | best_val_ap=0.3343 @ round 140 | patience=1/20 | converged=False
+2026-12-11 07:24:31 | fedgnn.fed.server | INFO | server | round 142/300 | train_loss=0.1699 | val_ap=0.3349 | best_val_ap=0.3349 @ round 142 | patience=0/20 | converged=False
+2026-12-11 07:27:13 | fedgnn.fed.server | INFO | server | round 143/300 | train_loss=0.1696 | val_ap=0.3354 | best_val_ap=0.3354 @ round 143 | patience=0/20 | converged=False
+2026-12-11 07:29:54 | fedgnn.fed.server | INFO | server | round 144/300 | train_loss=0.1694 | val_ap=0.3365 | best_val_ap=0.3365 @ round 144 | patience=0/20 | converged=False
+2026-12-11 07:32:33 | fedgnn.fed.server | INFO | server | round 145/300 | train_loss=0.1692 | val_ap=0.3360 | best_val_ap=0.3365 @ round 144 | patience=1/20 | converged=False
+2026-12-11 07:35:11 | fedgnn.fed.server | INFO | server | round 146/300 | train_loss=0.1686 | val_ap=0.3361 | best_val_ap=0.3365 @ round 144 | patience=2/20 | converged=False
+2026-12-11 07:37:50 | fedgnn.fed.server | INFO | server | round 147/300 | train_loss=0.1697 | val_ap=0.3371 | best_val_ap=0.3371 @ round 147 | patience=0/20 | converged=False
+2026-12-11 07:40:28 | fedgnn.fed.server | INFO | server | round 148/300 | train_loss=0.1679 | val_ap=0.3373 | best_val_ap=0.3373 @ round 148 | patience=0/20 | converged=False
+2026-12-11 07:43:08 | fedgnn.fed.server | INFO | server | round 149/300 | train_loss=0.1684 | val_ap=0.3363 | best_val_ap=0.3373 @ round 148 | patience=1/20 | converged=False
+2026-12-11 07:45:49 | fedgnn.fed.server | INFO | server | round 150/300 | train_loss=0.1687 | val_ap=0.3377 | best_val_ap=0.3377 @ round 150 | patience=0/20 | converged=False
+2026-12-11 07:48:28 | fedgnn.fed.server | INFO | server | round 151/300 | train_loss=0.1697 | val_ap=0.3379 | best_val_ap=0.3379 @ round 151 | patience=0/20 | converged=False
+2026-12-11 07:51:11 | fedgnn.fed.server | INFO | server | round 152/300 | train_loss=0.1671 | val_ap=0.3387 | best_val_ap=0.3387 @ round 152 | patience=0/20 | converged=False
+2026-12-11 07:53:52 | fedgnn.fed.server | INFO | server | round 153/300 | train_loss=0.1669 | val_ap=0.3368 | best_val_ap=0.3387 @ round 152 | patience=1/20 | converged=False
+2026-12-11 07:56:30 | fedgnn.fed.server | INFO | server | round 154/300 | train_loss=0.1677 | val_ap=0.3389 | best_val_ap=0.3389 @ round 154 | patience=0/20 | converged=False
+2026-12-11 07:59:09 | fedgnn.fed.server | INFO | server | round 155/300 | train_loss=0.1670 | val_ap=0.3390 | best_val_ap=0.3389 @ round 154 | patience=1/20 | converged=False
+2026-12-11 08:01:50 | fedgnn.fed.server | INFO | server | round 156/300 | train_loss=0.1683 | val_ap=0.3404 | best_val_ap=0.3404 @ round 156 | patience=0/20 | converged=False
+2026-12-11 08:04:32 | fedgnn.fed.server | INFO | server | round 157/300 | train_loss=0.1683 | val_ap=0.3402 | best_val_ap=0.3404 @ round 156 | patience=1/20 | converged=False
+2026-12-11 08:07:15 | fedgnn.fed.server | INFO | server | round 158/300 | train_loss=0.1674 | val_ap=0.3390 | best_val_ap=0.3404 @ round 156 | patience=2/20 | converged=False
+2026-12-11 08:09:57 | fedgnn.fed.server | INFO | server | round 159/300 | train_loss=0.1660 | val_ap=0.3406 | best_val_ap=0.3406 @ round 159 | patience=0/20 | converged=False
+2026-12-11 08:12:37 | fedgnn.fed.server | INFO | server | round 160/300 | train_loss=0.1668 | val_ap=0.3417 | best_val_ap=0.3417 @ round 160 | patience=0/20 | converged=False
+2026-12-11 08:15:15 | fedgnn.fed.server | INFO | server | round 161/300 | train_loss=0.1660 | val_ap=0.3410 | best_val_ap=0.3417 @ round 160 | patience=1/20 | converged=False
+2026-12-11 08:17:58 | fedgnn.fed.server | INFO | server | round 162/300 | train_loss=0.1671 | val_ap=0.3442 | best_val_ap=0.3442 @ round 162 | patience=0/20 | converged=False
+2026-12-11 08:20:37 | fedgnn.fed.server | INFO | server | round 163/300 | train_loss=0.1654 | val_ap=0.3431 | best_val_ap=0.3442 @ round 162 | patience=1/20 | converged=False
+2026-12-11 08:23:17 | fedgnn.fed.server | INFO | server | round 164/300 | train_loss=0.1676 | val_ap=0.3424 | best_val_ap=0.3442 @ round 162 | patience=2/20 | converged=False
+2026-12-11 08:25:58 | fedgnn.fed.server | INFO | server | round 165/300 | train_loss=0.1684 | val_ap=0.3424 | best_val_ap=0.3442 @ round 162 | patience=3/20 | converged=False
+2026-12-11 08:28:40 | fedgnn.fed.server | INFO | server | round 166/300 | train_loss=0.1658 | val_ap=0.3447 | best_val_ap=0.3447 @ round 166 | patience=0/20 | converged=False
+2026-12-11 08:31:19 | fedgnn.fed.server | INFO | server | round 167/300 | train_loss=0.1669 | val_ap=0.3454 | best_val_ap=0.3454 @ round 167 | patience=0/20 | converged=False
+2026-12-11 08:33:58 | fedgnn.fed.server | INFO | server | round 168/300 | train_loss=0.1660 | val_ap=0.3435 | best_val_ap=0.3454 @ round 167 | patience=1/20 | converged=False
+2026-12-11 08:36:39 | fedgnn.fed.server | INFO | server | round 169/300 | train_loss=0.1666 | val_ap=0.3456 | best_val_ap=0.3456 @ round 169 | patience=0/20 | converged=False
+2026-12-11 08:39:18 | fedgnn.fed.server | INFO | server | round 170/300 | train_loss=0.1657 | val_ap=0.3445 | best_val_ap=0.3456 @ round 169 | patience=1/20 | converged=False
+2026-12-11 08:42:00 | fedgnn.fed.server | INFO | server | round 171/300 | train_loss=0.1652 | val_ap=0.3455 | best_val_ap=0.3456 @ round 169 | patience=2/20 | converged=False
+2026-12-11 08:44:40 | fedgnn.fed.server | INFO | server | round 172/300 | train_loss=0.1647 | val_ap=0.3465 | best_val_ap=0.3465 @ round 172 | patience=0/20 | converged=False
+2026-12-11 08:47:21 | fedgnn.fed.server | INFO | server | round 173/300 | train_loss=0.1655 | val_ap=0.3453 | best_val_ap=0.3465 @ round 172 | patience=1/20 | converged=False
+2026-12-11 08:50:03 | fedgnn.fed.server | INFO | server | round 174/300 | train_loss=0.1658 | val_ap=0.3457 | best_val_ap=0.3465 @ round 172 | patience=2/20 | converged=False
+2026-12-11 08:52:42 | fedgnn.fed.server | INFO | server | round 175/300 | train_loss=0.1658 | val_ap=0.3479 | best_val_ap=0.3479 @ round 175 | patience=0/20 | converged=False
+2026-12-11 08:55:23 | fedgnn.fed.server | INFO | server | round 176/300 | train_loss=0.1648 | val_ap=0.3465 | best_val_ap=0.3479 @ round 175 | patience=1/20 | converged=False
+2026-12-11 08:58:02 | fedgnn.fed.server | INFO | server | round 177/300 | train_loss=0.1665 | val_ap=0.3471 | best_val_ap=0.3479 @ round 175 | patience=2/20 | converged=False
+2026-12-11 09:00:42 | fedgnn.fed.server | INFO | server | round 178/300 | train_loss=0.1656 | val_ap=0.3479 | best_val_ap=0.3479 @ round 175 | patience=3/20 | converged=False
+2026-12-11 09:03:23 | fedgnn.fed.server | INFO | server | round 179/300 | train_loss=0.1632 | val_ap=0.3496 | best_val_ap=0.3496 @ round 179 | patience=0/20 | converged=False
+2026-12-11 09:06:01 | fedgnn.fed.server | INFO | server | round 180/300 | train_loss=0.1641 | val_ap=0.3487 | best_val_ap=0.3496 @ round 179 | patience=1/20 | converged=False
+2026-12-11 09:08:40 | fedgnn.fed.server | INFO | server | round 181/300 | train_loss=0.1641 | val_ap=0.3501 | best_val_ap=0.3501 @ round 181 | patience=0/20 | converged=False
+2026-12-11 09:11:17 | fedgnn.fed.server | INFO | server | round 182/300 | train_loss=0.1656 | val_ap=0.3511 | best_val_ap=0.3511 @ round 182 | patience=0/20 | converged=False
+2026-12-11 09:13:58 | fedgnn.fed.server | INFO | server | round 183/300 | train_loss=0.1645 | val_ap=0.3493 | best_val_ap=0.3511 @ round 182 | patience=1/20 | converged=False
+2026-12-11 09:16:41 | fedgnn.fed.server | INFO | server | round 184/300 | train_loss=0.1637 | val_ap=0.3491 | best_val_ap=0.3511 @ round 182 | patience=2/20 | converged=False
+2026-12-11 09:19:21 | fedgnn.fed.server | INFO | server | round 185/300 | train_loss=0.1639 | val_ap=0.3515 | best_val_ap=0.3515 @ round 185 | patience=0/20 | converged=False
+2026-12-11 09:22:00 | fedgnn.fed.server | INFO | server | round 186/300 | train_loss=0.1638 | val_ap=0.3506 | best_val_ap=0.3515 @ round 185 | patience=1/20 | converged=False
+2026-12-11 09:24:39 | fedgnn.fed.server | INFO | server | round 187/300 | train_loss=0.1653 | val_ap=0.3512 | best_val_ap=0.3515 @ round 185 | patience=2/20 | converged=False
+2026-12-11 09:27:16 | fedgnn.fed.server | INFO | server | round 188/300 | train_loss=0.1637 | val_ap=0.3524 | best_val_ap=0.3524 @ round 188 | patience=0/20 | converged=False
+2026-12-11 09:29:58 | fedgnn.fed.server | INFO | server | round 189/300 | train_loss=0.1650 | val_ap=0.3526 | best_val_ap=0.3526 @ round 189 | patience=0/20 | converged=False
+2026-12-11 09:32:37 | fedgnn.fed.server | INFO | server | round 190/300 | train_loss=0.1648 | val_ap=0.3509 | best_val_ap=0.3526 @ round 189 | patience=1/20 | converged=False
+2026-12-11 09:35:16 | fedgnn.fed.server | INFO | server | round 191/300 | train_loss=0.1619 | val_ap=0.3520 | best_val_ap=0.3526 @ round 189 | patience=2/20 | converged=False
+2026-12-11 09:37:54 | fedgnn.fed.server | INFO | server | round 192/300 | train_loss=0.1658 | val_ap=0.3526 | best_val_ap=0.3526 @ round 189 | patience=3/20 | converged=False
+2026-12-11 09:40:34 | fedgnn.fed.server | INFO | server | round 193/300 | train_loss=0.1631 | val_ap=0.3529 | best_val_ap=0.3529 @ round 193 | patience=0/20 | converged=False
+2026-12-11 09:43:17 | fedgnn.fed.server | INFO | server | round 194/300 | train_loss=0.1630 | val_ap=0.3541 | best_val_ap=0.3541 @ round 194 | patience=0/20 | converged=False
+2026-12-11 09:45:59 | fedgnn.fed.server | INFO | server | round 195/300 | train_loss=0.1621 | val_ap=0.3518 | best_val_ap=0.3541 @ round 194 | patience=1/20 | converged=False
+2026-12-11 09:48:38 | fedgnn.fed.server | INFO | server | round 196/300 | train_loss=0.1644 | val_ap=0.3538 | best_val_ap=0.3541 @ round 194 | patience=2/20 | converged=False
+2026-12-11 09:51:17 | fedgnn.fed.server | INFO | server | round 197/300 | train_loss=0.1646 | val_ap=0.3544 | best_val_ap=0.3544 @ round 197 | patience=0/20 | converged=False
+2026-12-11 09:53:59 | fedgnn.fed.server | INFO | server | round 198/300 | train_loss=0.1626 | val_ap=0.3541 | best_val_ap=0.3544 @ round 197 | patience=1/20 | converged=False
+2026-12-11 09:56:43 | fedgnn.fed.server | INFO | server | round 199/300 | train_loss=0.1633 | val_ap=0.3544 | best_val_ap=0.3544 @ round 197 | patience=2/20 | converged=False
+2026-12-11 09:59:27 | fedgnn.fed.server | INFO | server | round 200/300 | train_loss=0.1632 | val_ap=0.3548 | best_val_ap=0.3548 @ round 200 | patience=0/20 | converged=False
+2026-12-11 10:02:12 | fedgnn.fed.server | INFO | server | round 201/300 | train_loss=0.1629 | val_ap=0.3556 | best_val_ap=0.3556 @ round 201 | patience=0/20 | converged=False
+2026-12-11 10:04:51 | fedgnn.fed.server | INFO | server | round 202/300 | train_loss=0.1613 | val_ap=0.3556 | best_val_ap=0.3556 @ round 201 | patience=1/20 | converged=False
+2026-12-11 10:07:30 | fedgnn.fed.server | INFO | server | round 203/300 | train_loss=0.1626 | val_ap=0.3552 | best_val_ap=0.3556 @ round 201 | patience=2/20 | converged=False
+2026-12-11 10:10:14 | fedgnn.fed.server | INFO | server | round 204/300 | train_loss=0.1620 | val_ap=0.3548 | best_val_ap=0.3556 @ round 201 | patience=3/20 | converged=False
+2026-12-11 10:12:54 | fedgnn.fed.server | INFO | server | round 205/300 | train_loss=0.1635 | val_ap=0.3534 | best_val_ap=0.3556 @ round 201 | patience=4/20 | converged=False
+2026-12-11 10:15:33 | fedgnn.fed.server | INFO | server | round 206/300 | train_loss=0.1616 | val_ap=0.3538 | best_val_ap=0.3556 @ round 201 | patience=5/20 | converged=False
+2026-12-11 10:18:15 | fedgnn.fed.server | INFO | server | round 207/300 | train_loss=0.1626 | val_ap=0.3576 | best_val_ap=0.3576 @ round 207 | patience=0/20 | converged=False
+2026-12-11 10:20:55 | fedgnn.fed.server | INFO | server | round 208/300 | train_loss=0.1622 | val_ap=0.3562 | best_val_ap=0.3576 @ round 207 | patience=1/20 | converged=False
+2026-12-11 10:23:37 | fedgnn.fed.server | INFO | server | round 209/300 | train_loss=0.1617 | val_ap=0.3579 | best_val_ap=0.3579 @ round 209 | patience=0/20 | converged=False
+2026-12-11 10:26:17 | fedgnn.fed.server | INFO | server | round 210/300 | train_loss=0.1619 | val_ap=0.3558 | best_val_ap=0.3579 @ round 209 | patience=1/20 | converged=False
+2026-12-11 10:28:58 | fedgnn.fed.server | INFO | server | round 211/300 | train_loss=0.1609 | val_ap=0.3561 | best_val_ap=0.3579 @ round 209 | patience=2/20 | converged=False
+2026-12-11 10:31:38 | fedgnn.fed.server | INFO | server | round 212/300 | train_loss=0.1618 | val_ap=0.3555 | best_val_ap=0.3579 @ round 209 | patience=3/20 | converged=False
+2026-12-11 10:34:19 | fedgnn.fed.server | INFO | server | round 213/300 | train_loss=0.1618 | val_ap=0.3569 | best_val_ap=0.3579 @ round 209 | patience=4/20 | converged=False
+2026-12-11 10:37:01 | fedgnn.fed.server | INFO | server | round 214/300 | train_loss=0.1624 | val_ap=0.3576 | best_val_ap=0.3579 @ round 209 | patience=5/20 | converged=False
+2026-12-11 10:39:43 | fedgnn.fed.server | INFO | server | round 215/300 | train_loss=0.1628 | val_ap=0.3580 | best_val_ap=0.3580 @ round 215 | patience=0/20 | converged=False
+2026-12-11 10:42:19 | fedgnn.fed.server | INFO | server | round 216/300 | train_loss=0.1618 | val_ap=0.3584 | best_val_ap=0.3584 @ round 216 | patience=0/20 | converged=False
+2026-12-11 10:44:59 | fedgnn.fed.server | INFO | server | round 217/300 | train_loss=0.1616 | val_ap=0.3567 | best_val_ap=0.3584 @ round 216 | patience=1/20 | converged=False
+2026-12-11 10:47:38 | fedgnn.fed.server | INFO | server | round 218/300 | train_loss=0.1609 | val_ap=0.3589 | best_val_ap=0.3589 @ round 218 | patience=0/20 | converged=False
+2026-12-11 10:50:20 | fedgnn.fed.server | INFO | server | round 219/300 | train_loss=0.1616 | val_ap=0.3582 | best_val_ap=0.3589 @ round 218 | patience=1/20 | converged=False
+2026-12-11 10:52:59 | fedgnn.fed.server | INFO | server | round 220/300 | train_loss=0.1618 | val_ap=0.3571 | best_val_ap=0.3589 @ round 218 | patience=2/20 | converged=False
+2026-12-11 10:55:37 | fedgnn.fed.server | INFO | server | round 221/300 | train_loss=0.1605 | val_ap=0.3592 | best_val_ap=0.3592 @ round 221 | patience=0/20 | converged=False
+2026-12-11 10:58:15 | fedgnn.fed.server | INFO | server | round 222/300 | train_loss=0.1606 | val_ap=0.3596 | best_val_ap=0.3596 @ round 222 | patience=0/20 | converged=False
+2026-12-11 11:00:57 | fedgnn.fed.server | INFO | server | round 223/300 | train_loss=0.1614 | val_ap=0.3618 | best_val_ap=0.3618 @ round 223 | patience=0/20 | converged=False
+2026-12-11 11:03:37 | fedgnn.fed.server | INFO | server | round 224/300 | train_loss=0.1603 | val_ap=0.3604 | best_val_ap=0.3618 @ round 223 | patience=1/20 | converged=False
+2026-12-11 11:06:17 | fedgnn.fed.server | INFO | server | round 225/300 | train_loss=0.1615 | val_ap=0.3611 | best_val_ap=0.3618 @ round 223 | patience=2/20 | converged=False
+2026-12-11 11:09:00 | fedgnn.fed.server | INFO | server | round 226/300 | train_loss=0.1612 | val_ap=0.3600 | best_val_ap=0.3618 @ round 223 | patience=3/20 | converged=False
+2026-12-11 11:11:38 | fedgnn.fed.server | INFO | server | round 227/300 | train_loss=0.1615 | val_ap=0.3608 | best_val_ap=0.3618 @ round 223 | patience=4/20 | converged=False
+2026-12-11 11:14:17 | fedgnn.fed.server | INFO | server | round 228/300 | train_loss=0.1602 | val_ap=0.3620 | best_val_ap=0.3620 @ round 228 | patience=0/20 | converged=False
+2026-12-11 11:16:55 | fedgnn.fed.server | INFO | server | round 229/300 | train_loss=0.1611 | val_ap=0.3617 | best_val_ap=0.3620 @ round 228 | patience=1/20 | converged=False
+2026-12-11 11:19:34 | fedgnn.fed.server | INFO | server | round 230/300 | train_loss=0.1606 | val_ap=0.3605 | best_val_ap=0.3620 @ round 228 | patience=2/20 | converged=False
+2026-12-11 11:22:12 | fedgnn.fed.server | INFO | server | round 231/300 | train_loss=0.1607 | val_ap=0.3608 | best_val_ap=0.3620 @ round 228 | patience=3/20 | converged=False
+2026-12-11 11:24:50 | fedgnn.fed.server | INFO | server | round 232/300 | train_loss=0.1602 | val_ap=0.3625 | best_val_ap=0.3625 @ round 232 | patience=0/20 | converged=False
+2026-12-11 11:27:27 | fedgnn.fed.server | INFO | server | round 233/300 | train_loss=0.1592 | val_ap=0.3623 | best_val_ap=0.3625 @ round 232 | patience=1/20 | converged=False
+2026-12-11 11:30:08 | fedgnn.fed.server | INFO | server | round 234/300 | train_loss=0.1586 | val_ap=0.3631 | best_val_ap=0.3631 @ round 234 | patience=0/20 | converged=False
+2026-12-11 11:32:47 | fedgnn.fed.server | INFO | server | round 235/300 | train_loss=0.1602 | val_ap=0.3632 | best_val_ap=0.3631 @ round 234 | patience=1/20 | converged=False
+2026-12-11 11:35:25 | fedgnn.fed.server | INFO | server | round 236/300 | train_loss=0.1598 | val_ap=0.3625 | best_val_ap=0.3631 @ round 234 | patience=2/20 | converged=False
+2026-12-11 11:38:03 | fedgnn.fed.server | INFO | server | round 237/300 | train_loss=0.1593 | val_ap=0.3625 | best_val_ap=0.3631 @ round 234 | patience=3/20 | converged=False
+2026-12-11 11:40:42 | fedgnn.fed.server | INFO | server | round 238/300 | train_loss=0.1601 | val_ap=0.3628 | best_val_ap=0.3631 @ round 234 | patience=4/20 | converged=False
+2026-12-11 11:43:21 | fedgnn.fed.server | INFO | server | round 239/300 | train_loss=0.1606 | val_ap=0.3632 | best_val_ap=0.3631 @ round 234 | patience=5/20 | converged=False
+2026-12-11 11:45:58 | fedgnn.fed.server | INFO | server | round 240/300 | train_loss=0.1600 | val_ap=0.3610 | best_val_ap=0.3631 @ round 234 | patience=6/20 | converged=False
+2026-12-11 11:48:38 | fedgnn.fed.server | INFO | server | round 241/300 | train_loss=0.1591 | val_ap=0.3608 | best_val_ap=0.3631 @ round 234 | patience=7/20 | converged=False
+2026-12-11 11:51:19 | fedgnn.fed.server | INFO | server | round 242/300 | train_loss=0.1602 | val_ap=0.3628 | best_val_ap=0.3631 @ round 234 | patience=8/20 | converged=False
+2026-12-11 11:53:58 | fedgnn.fed.server | INFO | server | round 243/300 | train_loss=0.1593 | val_ap=0.3625 | best_val_ap=0.3631 @ round 234 | patience=9/20 | converged=False
+2026-12-11 11:56:35 | fedgnn.fed.server | INFO | server | round 244/300 | train_loss=0.1607 | val_ap=0.3633 | best_val_ap=0.3633 @ round 244 | patience=0/20 | converged=False
+2026-12-11 11:59:14 | fedgnn.fed.server | INFO | server | round 245/300 | train_loss=0.1602 | val_ap=0.3625 | best_val_ap=0.3633 @ round 244 | patience=1/20 | converged=False
+2026-12-11 12:01:53 | fedgnn.fed.server | INFO | server | round 246/300 | train_loss=0.1591 | val_ap=0.3626 | best_val_ap=0.3633 @ round 244 | patience=2/20 | converged=False
+2026-12-11 12:04:33 | fedgnn.fed.server | INFO | server | round 247/300 | train_loss=0.1591 | val_ap=0.3640 | best_val_ap=0.3640 @ round 247 | patience=0/20 | converged=False
+2026-12-11 12:07:15 | fedgnn.fed.server | INFO | server | round 248/300 | train_loss=0.1606 | val_ap=0.3634 | best_val_ap=0.3640 @ round 247 | patience=1/20 | converged=False
+2026-12-11 12:09:55 | fedgnn.fed.server | INFO | server | round 249/300 | train_loss=0.1595 | val_ap=0.3634 | best_val_ap=0.3640 @ round 247 | patience=2/20 | converged=False
+2026-12-11 12:12:33 | fedgnn.fed.server | INFO | server | round 250/300 | train_loss=0.1610 | val_ap=0.3636 | best_val_ap=0.3640 @ round 247 | patience=3/20 | converged=False
+2026-12-11 12:15:14 | fedgnn.fed.server | INFO | server | round 251/300 | train_loss=0.1588 | val_ap=0.3656 | best_val_ap=0.3656 @ round 251 | patience=0/20 | converged=False
+2026-12-11 12:17:58 | fedgnn.fed.server | INFO | server | round 252/300 | train_loss=0.1596 | val_ap=0.3644 | best_val_ap=0.3656 @ round 251 | patience=1/20 | converged=False
+2026-12-11 12:20:38 | fedgnn.fed.server | INFO | server | round 253/300 | train_loss=0.1592 | val_ap=0.3653 | best_val_ap=0.3656 @ round 251 | patience=2/20 | converged=False
+2026-12-11 12:23:18 | fedgnn.fed.server | INFO | server | round 254/300 | train_loss=0.1599 | val_ap=0.3653 | best_val_ap=0.3656 @ round 251 | patience=3/20 | converged=False
+2026-12-11 12:25:57 | fedgnn.fed.server | INFO | server | round 255/300 | train_loss=0.1593 | val_ap=0.3654 | best_val_ap=0.3656 @ round 251 | patience=4/20 | converged=False
+2026-12-11 12:28:40 | fedgnn.fed.server | INFO | server | round 256/300 | train_loss=0.1586 | val_ap=0.3645 | best_val_ap=0.3656 @ round 251 | patience=5/20 | converged=False
+2026-12-11 12:31:19 | fedgnn.fed.server | INFO | server | round 257/300 | train_loss=0.1589 | val_ap=0.3644 | best_val_ap=0.3656 @ round 251 | patience=6/20 | converged=False
+2026-12-11 12:33:59 | fedgnn.fed.server | INFO | server | round 258/300 | train_loss=0.1584 | val_ap=0.3650 | best_val_ap=0.3656 @ round 251 | patience=7/20 | converged=False
+2026-12-11 12:36:39 | fedgnn.fed.server | INFO | server | round 259/300 | train_loss=0.1596 | val_ap=0.3646 | best_val_ap=0.3656 @ round 251 | patience=8/20 | converged=False
+2026-12-11 12:39:20 | fedgnn.fed.server | INFO | server | round 260/300 | train_loss=0.1592 | val_ap=0.3661 | best_val_ap=0.3661 @ round 260 | patience=0/20 | converged=False
+2026-12-11 12:42:00 | fedgnn.fed.server | INFO | server | round 261/300 | train_loss=0.1599 | val_ap=0.3657 | best_val_ap=0.3661 @ round 260 | patience=1/20 | converged=False
+2026-12-11 12:44:39 | fedgnn.fed.server | INFO | server | round 262/300 | train_loss=0.1586 | val_ap=0.3677 | best_val_ap=0.3677 @ round 262 | patience=0/20 | converged=False
+2026-12-11 12:47:18 | fedgnn.fed.server | INFO | server | round 263/300 | train_loss=0.1584 | val_ap=0.3683 | best_val_ap=0.3683 @ round 263 | patience=0/20 | converged=False
+2026-12-11 12:49:57 | fedgnn.fed.server | INFO | server | round 264/300 | train_loss=0.1587 | val_ap=0.3656 | best_val_ap=0.3683 @ round 263 | patience=1/20 | converged=False
+2026-12-11 12:52:38 | fedgnn.fed.server | INFO | server | round 265/300 | train_loss=0.1595 | val_ap=0.3665 | best_val_ap=0.3683 @ round 263 | patience=2/20 | converged=False
+2026-12-11 12:55:22 | fedgnn.fed.server | INFO | server | round 266/300 | train_loss=0.1584 | val_ap=0.3664 | best_val_ap=0.3683 @ round 263 | patience=3/20 | converged=False
+2026-12-11 12:58:18 | fedgnn.fed.server | INFO | server | round 267/300 | train_loss=0.1591 | val_ap=0.3674 | best_val_ap=0.3683 @ round 263 | patience=4/20 | converged=False
+2026-12-11 13:01:02 | fedgnn.fed.server | INFO | server | round 268/300 | train_loss=0.1592 | val_ap=0.3680 | best_val_ap=0.3683 @ round 263 | patience=5/20 | converged=False
+2026-12-11 13:03:46 | fedgnn.fed.server | INFO | server | round 269/300 | train_loss=0.1589 | val_ap=0.3687 | best_val_ap=0.3687 @ round 269 | patience=0/20 | converged=False
+2026-12-11 13:06:27 | fedgnn.fed.server | INFO | server | round 270/300 | train_loss=0.1590 | val_ap=0.3682 | best_val_ap=0.3687 @ round 269 | patience=1/20 | converged=False
+2026-12-11 13:09:06 | fedgnn.fed.server | INFO | server | round 271/300 | train_loss=0.1582 | val_ap=0.3682 | best_val_ap=0.3687 @ round 269 | patience=2/20 | converged=False
+2026-12-11 13:11:54 | fedgnn.fed.server | INFO | server | round 272/300 | train_loss=0.1583 | val_ap=0.3665 | best_val_ap=0.3687 @ round 269 | patience=3/20 | converged=False
+2026-12-11 13:14:38 | fedgnn.fed.server | INFO | server | round 273/300 | train_loss=0.1588 | val_ap=0.3672 | best_val_ap=0.3687 @ round 269 | patience=4/20 | converged=False
+2026-12-11 13:17:23 | fedgnn.fed.server | INFO | server | round 274/300 | train_loss=0.1584 | val_ap=0.3673 | best_val_ap=0.3687 @ round 269 | patience=5/20 | converged=False
+2026-12-11 13:20:04 | fedgnn.fed.server | INFO | server | round 275/300 | train_loss=0.1585 | val_ap=0.3681 | best_val_ap=0.3687 @ round 269 | patience=6/20 | converged=False
+2026-12-11 13:22:46 | fedgnn.fed.server | INFO | server | round 276/300 | train_loss=0.1579 | val_ap=0.3674 | best_val_ap=0.3687 @ round 269 | patience=7/20 | converged=False
+2026-12-11 13:25:27 | fedgnn.fed.server | INFO | server | round 277/300 | train_loss=0.1575 | val_ap=0.3675 | best_val_ap=0.3687 @ round 269 | patience=8/20 | converged=False
+2026-12-11 13:28:10 | fedgnn.fed.server | INFO | server | round 278/300 | train_loss=0.1576 | val_ap=0.3677 | best_val_ap=0.3687 @ round 269 | patience=9/20 | converged=False
+2026-12-11 13:30:54 | fedgnn.fed.server | INFO | server | round 279/300 | train_loss=0.1568 | val_ap=0.3685 | best_val_ap=0.3687 @ round 269 | patience=10/20 | converged=False
+2026-12-11 13:33:35 | fedgnn.fed.server | INFO | server | round 280/300 | train_loss=0.1571 | val_ap=0.3686 | best_val_ap=0.3687 @ round 269 | patience=11/20 | converged=False
+2026-12-11 13:36:20 | fedgnn.fed.server | INFO | server | round 281/300 | train_loss=0.1577 | val_ap=0.3689 | best_val_ap=0.3689 @ round 281 | patience=0/20 | converged=False
+2026-12-11 13:39:04 | fedgnn.fed.server | INFO | server | round 282/300 | train_loss=0.1565 | val_ap=0.3700 | best_val_ap=0.3700 @ round 282 | patience=0/20 | converged=False
+2026-12-11 13:41:46 | fedgnn.fed.server | INFO | server | round 283/300 | train_loss=0.1584 | val_ap=0.3699 | best_val_ap=0.3700 @ round 282 | patience=1/20 | converged=False
+2026-12-11 13:44:29 | fedgnn.fed.server | INFO | server | round 284/300 | train_loss=0.1570 | val_ap=0.3690 | best_val_ap=0.3700 @ round 282 | patience=2/20 | converged=False
+2026-12-11 13:47:11 | fedgnn.fed.server | INFO | server | round 285/300 | train_loss=0.1586 | val_ap=0.3692 | best_val_ap=0.3700 @ round 282 | patience=3/20 | converged=False
+2026-12-11 13:49:54 | fedgnn.fed.server | INFO | server | round 286/300 | train_loss=0.1569 | val_ap=0.3691 | best_val_ap=0.3700 @ round 282 | patience=4/20 | converged=False
+2026-12-11 13:52:38 | fedgnn.fed.server | INFO | server | round 287/300 | train_loss=0.1576 | val_ap=0.3702 | best_val_ap=0.3702 @ round 287 | patience=0/20 | converged=False
+2026-12-11 13:55:25 | fedgnn.fed.server | INFO | server | round 288/300 | train_loss=0.1569 | val_ap=0.3691 | best_val_ap=0.3702 @ round 287 | patience=1/20 | converged=False
+2026-12-11 13:58:11 | fedgnn.fed.server | INFO | server | round 289/300 | train_loss=0.1573 | val_ap=0.3700 | best_val_ap=0.3702 @ round 287 | patience=2/20 | converged=False
+2026-12-11 14:00:53 | fedgnn.fed.server | INFO | server | round 290/300 | train_loss=0.1580 | val_ap=0.3728 | best_val_ap=0.3728 @ round 290 | patience=0/20 | converged=False
+2026-12-11 14:03:35 | fedgnn.fed.server | INFO | server | round 291/300 | train_loss=0.1557 | val_ap=0.3706 | best_val_ap=0.3728 @ round 290 | patience=1/20 | converged=False
+2026-12-11 14:06:07 | fedgnn.fed.server | INFO | server | round 292/300 | train_loss=0.1576 | val_ap=0.3711 | best_val_ap=0.3728 @ round 290 | patience=2/20 | converged=False
+2026-12-11 14:08:59 | fedgnn.fed.server | INFO | server | round 293/300 | train_loss=0.1566 | val_ap=0.3694 | best_val_ap=0.3728 @ round 290 | patience=3/20 | converged=False
+2026-12-11 14:12:13 | fedgnn.fed.server | INFO | server | round 294/300 | train_loss=0.1564 | val_ap=0.3702 | best_val_ap=0.3728 @ round 290 | patience=4/20 | converged=False
+2026-12-11 14:15:13 | fedgnn.fed.server | INFO | server | round 295/300 | train_loss=0.1579 | val_ap=0.3712 | best_val_ap=0.3728 @ round 290 | patience=5/20 | converged=False
+2026-12-11 14:18:02 | fedgnn.fed.server | INFO | server | round 296/300 | train_loss=0.1581 | val_ap=0.3696 | best_val_ap=0.3728 @ round 290 | patience=6/20 | converged=False
+2026-12-11 14:20:52 | fedgnn.fed.server | INFO | server | round 297/300 | train_loss=0.1570 | val_ap=0.3708 | best_val_ap=0.3728 @ round 290 | patience=7/20 | converged=False
+2026-12-11 14:23:45 | fedgnn.fed.server | INFO | server | round 298/300 | train_loss=0.1568 | val_ap=0.3696 | best_val_ap=0.3728 @ round 290 | patience=8/20 | converged=False
+2026-12-11 14:26:38 | fedgnn.fed.server | INFO | server | round 299/300 | train_loss=0.1556 | val_ap=0.3715 | best_val_ap=0.3728 @ round 290 | patience=9/20 | converged=False
+2026-12-11 14:29:12 | fedgnn.fed.server | INFO | server | round 300/300 | train_loss=0.1576 | val_ap=0.3719 | best_val_ap=0.3728 @ round 290 | patience=10/20 | converged=False
+2026-12-11 14:29:25 | fedgnn.train | INFO | completed: FedGCN_L2_GCN__seed45 | val_ap=0.3728 | test_ap=0.3450 | converged=False | 50262.99s
+2026-12-11 14:29:25 | fedgnn.train | INFO | starting run: FedGCN_L2_GCN__seed46 (2/2)
+2026-12-11 14:29:25 | fedgnn.data.partition | INFO | partitioning started | scheme=aml_bank | num_clients=10 | seed=46 (repartition_per_seed=True)
+2026-12-11 14:29:25 | fedgnn.data.partition | INFO | client assignment is valid (attempt 0).
+2026-12-11 14:29:25 | fedgnn.data.partition | INFO | partition 'aml_bank': edge_retention=0.115 | imbalance=0.000 | avg_degree_overall=0.430
+2026-12-11 14:29:27 | fedgnn.data.federated_dataset | INFO | client 0: n_nodes=247937 | n_edges=45454 | n_train=153495 | n_pos_train=445 | n_boundary=218807
+2026-12-11 14:29:30 | fedgnn.data.federated_dataset | INFO | client 1: n_nodes=247937 | n_edges=52636 | n_train=153572 | n_pos_train=356 | n_boundary=217328
+2026-12-11 14:29:32 | fedgnn.data.federated_dataset | INFO | client 2: n_nodes=247936 | n_edges=48424 | n_train=153393 | n_pos_train=384 | n_boundary=217148
+2026-12-11 14:29:34 | fedgnn.data.federated_dataset | INFO | client 3: n_nodes=247936 | n_edges=45256 | n_train=153369 | n_pos_train=372 | n_boundary=218272
+2026-12-11 14:29:35 | fedgnn.data.federated_dataset | INFO | client 4: n_nodes=247936 | n_edges=92890 | n_train=153309 | n_pos_train=446 | n_boundary=209477
+2026-12-11 14:29:37 | fedgnn.data.federated_dataset | INFO | client 5: n_nodes=247936 | n_edges=51984 | n_train=153461 | n_pos_train=373 | n_boundary=217915
+2026-12-11 14:29:38 | fedgnn.data.federated_dataset | INFO | client 6: n_nodes=247936 | n_edges=46832 | n_train=153379 | n_pos_train=362 | n_boundary=218003
+2026-12-11 14:29:40 | fedgnn.data.federated_dataset | INFO | client 7: n_nodes=247936 | n_edges=52838 | n_train=153313 | n_pos_train=443 | n_boundary=217879
+2026-12-11 14:29:42 | fedgnn.data.federated_dataset | INFO | client 8: n_nodes=247936 | n_edges=47572 | n_train=153455 | n_pos_train=413 | n_boundary=217967
+2026-12-11 14:29:43 | fedgnn.data.federated_dataset | INFO | client 9: n_nodes=247936 | n_edges=49538 | n_train=153665 | n_pos_train=409 | n_boundary=217203
+2026-12-11 14:29:43 | fedgnn.data.federated_dataset | INFO | federated dataset built: 10 active clients | total boundary nodes (counted repeatedly across clients)=2169999
+2026-12-11 14:29:47 | fedgnn.fed.fedgcn | INFO | FedGCN L=2: received nodes per client [903455, 882269, 885639, 904633, 1010383, 876160, 879378, 877456, 881564, 877788]
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:29:47 | fedgnn.models.build | INFO | model built | arch=gcn | virtual_nodes=False | parameters=6,468 | device=cpu
+2026-12-11 14:32:11 | fedgnn.fed.server | INFO | server | round 1/300 | train_loss=0.3859 | val_ap=0.0141 | best_val_ap=0.0141 @ round 1 | patience=0/20 | converged=False
+2026-12-11 14:34:37 | fedgnn.fed.server | INFO | server | round 2/300 | train_loss=0.3369 | val_ap=0.0266 | best_val_ap=0.0266 @ round 2 | patience=0/20 | converged=False
+2026-12-11 14:37:07 | fedgnn.fed.server | INFO | server | round 3/300 | train_loss=0.3103 | val_ap=0.0288 | best_val_ap=0.0288 @ round 3 | patience=0/20 | converged=False
+2026-12-11 14:39:38 | fedgnn.fed.server | INFO | server | round 4/300 | train_loss=0.2921 | val_ap=0.0324 | best_val_ap=0.0324 @ round 4 | patience=0/20 | converged=False
+2026-12-11 14:42:08 | fedgnn.fed.server | INFO | server | round 5/300 | train_loss=0.2779 | val_ap=0.0426 | best_val_ap=0.0426 @ round 5 | patience=0/20 | converged=False
+2026-12-11 14:44:38 | fedgnn.fed.server | INFO | server | round 6/300 | train_loss=0.2691 | val_ap=0.0607 | best_val_ap=0.0607 @ round 6 | patience=0/20 | converged=False
+2026-12-11 14:47:13 | fedgnn.fed.server | INFO | server | round 7/300 | train_loss=0.2607 | val_ap=0.0795 | best_val_ap=0.0795 @ round 7 | patience=0/20 | converged=False
+2026-12-11 14:49:49 | fedgnn.fed.server | INFO | server | round 8/300 | train_loss=0.2539 | val_ap=0.0992 | best_val_ap=0.0992 @ round 8 | patience=0/20 | converged=False
+2026-12-11 14:52:26 | fedgnn.fed.server | INFO | server | round 9/300 | train_loss=0.2478 | val_ap=0.1153 | best_val_ap=0.1153 @ round 9 | patience=0/20 | converged=False
+2026-12-11 14:55:01 | fedgnn.fed.server | INFO | server | round 10/300 | train_loss=0.2441 | val_ap=0.1317 | best_val_ap=0.1317 @ round 10 | patience=0/20 | converged=False
+2026-12-11 14:57:41 | fedgnn.fed.server | INFO | server | round 11/300 | train_loss=0.2413 | val_ap=0.1423 | best_val_ap=0.1423 @ round 11 | patience=0/20 | converged=False
+2026-12-11 15:00:17 | fedgnn.fed.server | INFO | server | round 12/300 | train_loss=0.2393 | val_ap=0.1526 | best_val_ap=0.1526 @ round 12 | patience=0/20 | converged=False
+2026-12-11 15:02:53 | fedgnn.fed.server | INFO | server | round 13/300 | train_loss=0.2352 | val_ap=0.1586 | best_val_ap=0.1586 @ round 13 | patience=0/20 | converged=False
+2026-12-11 15:05:28 | fedgnn.fed.server | INFO | server | round 14/300 | train_loss=0.2327 | val_ap=0.1653 | best_val_ap=0.1653 @ round 14 | patience=0/20 | converged=False
+2026-12-11 15:08:02 | fedgnn.fed.server | INFO | server | round 15/300 | train_loss=0.2286 | val_ap=0.1698 | best_val_ap=0.1698 @ round 15 | patience=0/20 | converged=False
+2026-12-11 15:10:36 | fedgnn.fed.server | INFO | server | round 16/300 | train_loss=0.2272 | val_ap=0.1744 | best_val_ap=0.1744 @ round 16 | patience=0/20 | converged=False
+2026-12-11 15:13:08 | fedgnn.fed.server | INFO | server | round 17/300 | train_loss=0.2255 | val_ap=0.1779 | best_val_ap=0.1779 @ round 17 | patience=0/20 | converged=False
+2026-12-11 15:15:42 | fedgnn.fed.server | INFO | server | round 18/300 | train_loss=0.2237 | val_ap=0.1819 | best_val_ap=0.1819 @ round 18 | patience=0/20 | converged=False
+2026-12-11 15:18:16 | fedgnn.fed.server | INFO | server | round 19/300 | train_loss=0.2246 | val_ap=0.1839 | best_val_ap=0.1839 @ round 19 | patience=0/20 | converged=False
+2026-12-11 15:20:51 | fedgnn.fed.server | INFO | server | round 20/300 | train_loss=0.2212 | val_ap=0.1860 | best_val_ap=0.1860 @ round 20 | patience=0/20 | converged=False
+2026-12-11 15:23:25 | fedgnn.fed.server | INFO | server | round 21/300 | train_loss=0.2186 | val_ap=0.1905 | best_val_ap=0.1905 @ round 21 | patience=0/20 | converged=False
+2026-12-11 15:25:59 | fedgnn.fed.server | INFO | server | round 22/300 | train_loss=0.2160 | val_ap=0.1914 | best_val_ap=0.1914 @ round 22 | patience=0/20 | converged=False
+2026-12-11 15:28:32 | fedgnn.fed.server | INFO | server | round 23/300 | train_loss=0.2160 | val_ap=0.1951 | best_val_ap=0.1951 @ round 23 | patience=0/20 | converged=False
+2026-12-11 15:31:03 | fedgnn.fed.server | INFO | server | round 24/300 | train_loss=0.2154 | val_ap=0.1984 | best_val_ap=0.1984 @ round 24 | patience=0/20 | converged=False
+2026-12-11 15:33:38 | fedgnn.fed.server | INFO | server | round 25/300 | train_loss=0.2140 | val_ap=0.2006 | best_val_ap=0.2006 @ round 25 | patience=0/20 | converged=False
+2026-12-11 15:36:10 | fedgnn.fed.server | INFO | server | round 26/300 | train_loss=0.2113 | val_ap=0.2071 | best_val_ap=0.2071 @ round 26 | patience=0/20 | converged=False
+2026-12-11 15:38:46 | fedgnn.fed.server | INFO | server | round 27/300 | train_loss=0.2101 | val_ap=0.2086 | best_val_ap=0.2086 @ round 27 | patience=0/20 | converged=False
+2026-12-11 15:41:23 | fedgnn.fed.server | INFO | server | round 28/300 | train_loss=0.2100 | val_ap=0.2140 | best_val_ap=0.2140 @ round 28 | patience=0/20 | converged=False
+2026-12-11 15:44:00 | fedgnn.fed.server | INFO | server | round 29/300 | train_loss=0.2093 | val_ap=0.2170 | best_val_ap=0.2170 @ round 29 | patience=0/20 | converged=False
+2026-12-11 15:46:35 | fedgnn.fed.server | INFO | server | round 30/300 | train_loss=0.2062 | val_ap=0.2201 | best_val_ap=0.2201 @ round 30 | patience=0/20 | converged=False
+2026-12-11 15:49:11 | fedgnn.fed.server | INFO | server | round 31/300 | train_loss=0.2066 | val_ap=0.2247 | best_val_ap=0.2247 @ round 31 | patience=0/20 | converged=False
+2026-12-11 15:51:47 | fedgnn.fed.server | INFO | server | round 32/300 | train_loss=0.2050 | val_ap=0.2283 | best_val_ap=0.2283 @ round 32 | patience=0/20 | converged=False
+2026-12-11 15:54:23 | fedgnn.fed.server | INFO | server | round 33/300 | train_loss=0.2049 | val_ap=0.2313 | best_val_ap=0.2313 @ round 33 | patience=0/20 | converged=False
+2026-12-11 15:56:59 | fedgnn.fed.server | INFO | server | round 34/300 | train_loss=0.2025 | val_ap=0.2326 | best_val_ap=0.2326 @ round 34 | patience=0/20 | converged=False
+2026-12-11 15:59:38 | fedgnn.fed.server | INFO | server | round 35/300 | train_loss=0.2042 | val_ap=0.2350 | best_val_ap=0.2350 @ round 35 | patience=0/20 | converged=False
+2026-12-11 16:02:15 | fedgnn.fed.server | INFO | server | round 36/300 | train_loss=0.2036 | val_ap=0.2399 | best_val_ap=0.2399 @ round 36 | patience=0/20 | converged=False
+2026-12-11 16:04:52 | fedgnn.fed.server | INFO | server | round 37/300 | train_loss=0.1999 | val_ap=0.2407 | best_val_ap=0.2407 @ round 37 | patience=0/20 | converged=False
+2026-12-11 16:07:26 | fedgnn.fed.server | INFO | server | round 38/300 | train_loss=0.1998 | val_ap=0.2447 | best_val_ap=0.2447 @ round 38 | patience=0/20 | converged=False
+2026-12-11 16:10:01 | fedgnn.fed.server | INFO | server | round 39/300 | train_loss=0.1980 | val_ap=0.2468 | best_val_ap=0.2468 @ round 39 | patience=0/20 | converged=False
+2026-12-11 16:12:37 | fedgnn.fed.server | INFO | server | round 40/300 | train_loss=0.1981 | val_ap=0.2499 | best_val_ap=0.2499 @ round 40 | patience=0/20 | converged=False
+2026-12-11 16:15:14 | fedgnn.fed.server | INFO | server | round 41/300 | train_loss=0.1976 | val_ap=0.2502 | best_val_ap=0.2502 @ round 41 | patience=0/20 | converged=False
+2026-12-11 16:17:51 | fedgnn.fed.server | INFO | server | round 42/300 | train_loss=0.1969 | val_ap=0.2537 | best_val_ap=0.2537 @ round 42 | patience=0/20 | converged=False
+2026-12-11 16:20:26 | fedgnn.fed.server | INFO | server | round 43/300 | train_loss=0.1958 | val_ap=0.2574 | best_val_ap=0.2574 @ round 43 | patience=0/20 | converged=False
+2026-12-11 16:23:01 | fedgnn.fed.server | INFO | server | round 44/300 | train_loss=0.1972 | val_ap=0.2585 | best_val_ap=0.2585 @ round 44 | patience=0/20 | converged=False
+2026-12-11 16:25:38 | fedgnn.fed.server | INFO | server | round 45/300 | train_loss=0.1945 | val_ap=0.2598 | best_val_ap=0.2598 @ round 45 | patience=0/20 | converged=False
+2026-12-11 16:28:19 | fedgnn.fed.server | INFO | server | round 46/300 | train_loss=0.1949 | val_ap=0.2624 | best_val_ap=0.2624 @ round 46 | patience=0/20 | converged=False
+2026-12-11 16:30:58 | fedgnn.fed.server | INFO | server | round 47/300 | train_loss=0.1936 | val_ap=0.2644 | best_val_ap=0.2644 @ round 47 | patience=0/20 | converged=False
+2026-12-11 16:33:40 | fedgnn.fed.server | INFO | server | round 48/300 | train_loss=0.1932 | val_ap=0.2656 | best_val_ap=0.2656 @ round 48 | patience=0/20 | converged=False
+2026-12-11 16:36:19 | fedgnn.fed.server | INFO | server | round 49/300 | train_loss=0.1942 | val_ap=0.2690 | best_val_ap=0.2690 @ round 49 | patience=0/20 | converged=False
+2026-12-11 16:38:57 | fedgnn.fed.server | INFO | server | round 50/300 | train_loss=0.1935 | val_ap=0.2697 | best_val_ap=0.2697 @ round 50 | patience=0/20 | converged=False
+2026-12-11 16:41:37 | fedgnn.fed.server | INFO | server | round 51/300 | train_loss=0.1913 | val_ap=0.2699 | best_val_ap=0.2699 @ round 51 | patience=0/20 | converged=False
+2026-12-11 16:44:14 | fedgnn.fed.server | INFO | server | round 52/300 | train_loss=0.1918 | val_ap=0.2730 | best_val_ap=0.2730 @ round 52 | patience=0/20 | converged=False
+2026-12-11 16:46:49 | fedgnn.fed.server | INFO | server | round 53/300 | train_loss=0.1913 | val_ap=0.2735 | best_val_ap=0.2735 @ round 53 | patience=0/20 | converged=False
+2026-12-11 16:49:26 | fedgnn.fed.server | INFO | server | round 54/300 | train_loss=0.1911 | val_ap=0.2770 | best_val_ap=0.2770 @ round 54 | patience=0/20 | converged=False
+2026-12-11 16:52:06 | fedgnn.fed.server | INFO | server | round 55/300 | train_loss=0.1900 | val_ap=0.2768 | best_val_ap=0.2770 @ round 54 | patience=1/20 | converged=False
+2026-12-11 16:54:47 | fedgnn.fed.server | INFO | server | round 56/300 | train_loss=0.1906 | val_ap=0.2775 | best_val_ap=0.2775 @ round 56 | patience=0/20 | converged=False
+2026-12-11 16:57:27 | fedgnn.fed.server | INFO | server | round 57/300 | train_loss=0.1896 | val_ap=0.2791 | best_val_ap=0.2791 @ round 57 | patience=0/20 | converged=False
+2026-12-11 17:00:07 | fedgnn.fed.server | INFO | server | round 58/300 | train_loss=0.1907 | val_ap=0.2812 | best_val_ap=0.2812 @ round 58 | patience=0/20 | converged=False
+2026-12-11 17:02:48 | fedgnn.fed.server | INFO | server | round 59/300 | train_loss=0.1869 | val_ap=0.2832 | best_val_ap=0.2832 @ round 59 | patience=0/20 | converged=False
+2026-12-11 17:05:31 | fedgnn.fed.server | INFO | server | round 60/300 | train_loss=0.1873 | val_ap=0.2824 | best_val_ap=0.2832 @ round 59 | patience=1/20 | converged=False
+2026-12-11 17:08:12 | fedgnn.fed.server | INFO | server | round 61/300 | train_loss=0.1876 | val_ap=0.2854 | best_val_ap=0.2854 @ round 61 | patience=0/20 | converged=False
+2026-12-11 17:10:51 | fedgnn.fed.server | INFO | server | round 62/300 | train_loss=0.1875 | val_ap=0.2836 | best_val_ap=0.2854 @ round 61 | patience=1/20 | converged=False
+2026-12-11 17:13:28 | fedgnn.fed.server | INFO | server | round 63/300 | train_loss=0.1874 | val_ap=0.2872 | best_val_ap=0.2872 @ round 63 | patience=0/20 | converged=False
+2026-12-11 17:16:06 | fedgnn.fed.server | INFO | server | round 64/300 | train_loss=0.1854 | val_ap=0.2869 | best_val_ap=0.2872 @ round 63 | patience=1/20 | converged=False
+2026-12-11 17:18:47 | fedgnn.fed.server | INFO | server | round 65/300 | train_loss=0.1853 | val_ap=0.2906 | best_val_ap=0.2906 @ round 65 | patience=0/20 | converged=False
+2026-12-11 17:21:27 | fedgnn.fed.server | INFO | server | round 66/300 | train_loss=0.1844 | val_ap=0.2905 | best_val_ap=0.2906 @ round 65 | patience=1/20 | converged=False
+2026-12-11 17:24:08 | fedgnn.fed.server | INFO | server | round 67/300 | train_loss=0.1846 | val_ap=0.2928 | best_val_ap=0.2928 @ round 67 | patience=0/20 | converged=False
+2026-12-11 17:26:48 | fedgnn.fed.server | INFO | server | round 68/300 | train_loss=0.1850 | val_ap=0.2948 | best_val_ap=0.2948 @ round 68 | patience=0/20 | converged=False
+2026-12-11 17:29:26 | fedgnn.fed.server | INFO | server | round 69/300 | train_loss=0.1849 | val_ap=0.2950 | best_val_ap=0.2950 @ round 69 | patience=0/20 | converged=False
+2026-12-11 17:32:12 | fedgnn.fed.server | INFO | server | round 70/300 | train_loss=0.1839 | val_ap=0.2957 | best_val_ap=0.2957 @ round 70 | patience=0/20 | converged=False
+2026-12-11 17:34:53 | fedgnn.fed.server | INFO | server | round 71/300 | train_loss=0.1829 | val_ap=0.2937 | best_val_ap=0.2957 @ round 70 | patience=1/20 | converged=False
+2026-12-11 17:37:33 | fedgnn.fed.server | INFO | server | round 72/300 | train_loss=0.1842 | val_ap=0.2973 | best_val_ap=0.2973 @ round 72 | patience=0/20 | converged=False
+2026-12-11 17:40:14 | fedgnn.fed.server | INFO | server | round 73/300 | train_loss=0.1826 | val_ap=0.2986 | best_val_ap=0.2986 @ round 73 | patience=0/20 | converged=False
+2026-12-11 17:42:53 | fedgnn.fed.server | INFO | server | round 74/300 | train_loss=0.1828 | val_ap=0.2995 | best_val_ap=0.2995 @ round 74 | patience=0/20 | converged=False
+2026-12-11 17:45:33 | fedgnn.fed.server | INFO | server | round 75/300 | train_loss=0.1842 | val_ap=0.2993 | best_val_ap=0.2995 @ round 74 | patience=1/20 | converged=False
+2026-12-11 17:48:09 | fedgnn.fed.server | INFO | server | round 76/300 | train_loss=0.1833 | val_ap=0.2985 | best_val_ap=0.2995 @ round 74 | patience=2/20 | converged=False
+2026-12-11 17:50:52 | fedgnn.fed.server | INFO | server | round 77/300 | train_loss=0.1824 | val_ap=0.3019 | best_val_ap=0.3019 @ round 77 | patience=0/20 | converged=False
+2026-12-11 17:53:30 | fedgnn.fed.server | INFO | server | round 78/300 | train_loss=0.1811 | val_ap=0.3026 | best_val_ap=0.3026 @ round 78 | patience=0/20 | converged=False
+2026-12-11 17:56:09 | fedgnn.fed.server | INFO | server | round 79/300 | train_loss=0.1825 | val_ap=0.3036 | best_val_ap=0.3036 @ round 79 | patience=0/20 | converged=False
+2026-12-11 17:58:48 | fedgnn.fed.server | INFO | server | round 80/300 | train_loss=0.1814 | val_ap=0.3037 | best_val_ap=0.3037 @ round 80 | patience=0/20 | converged=False
+2026-12-11 18:01:28 | fedgnn.fed.server | INFO | server | round 81/300 | train_loss=0.1809 | val_ap=0.3031 | best_val_ap=0.3037 @ round 80 | patience=1/20 | converged=False
+2026-12-11 18:04:07 | fedgnn.fed.server | INFO | server | round 82/300 | train_loss=0.1793 | val_ap=0.3057 | best_val_ap=0.3057 @ round 82 | patience=0/20 | converged=False
+2026-12-11 18:06:50 | fedgnn.fed.server | INFO | server | round 83/300 | train_loss=0.1813 | val_ap=0.3054 | best_val_ap=0.3057 @ round 82 | patience=1/20 | converged=False
+2026-12-11 18:09:29 | fedgnn.fed.server | INFO | server | round 84/300 | train_loss=0.1814 | val_ap=0.3068 | best_val_ap=0.3068 @ round 84 | patience=0/20 | converged=False
+2026-12-11 18:12:03 | fedgnn.fed.server | INFO | server | round 85/300 | train_loss=0.1803 | val_ap=0.3062 | best_val_ap=0.3068 @ round 84 | patience=1/20 | converged=False
+2026-12-11 18:14:36 | fedgnn.fed.server | INFO | server | round 86/300 | train_loss=0.1789 | val_ap=0.3076 | best_val_ap=0.3076 @ round 86 | patience=0/20 | converged=False
+2026-12-11 18:17:13 | fedgnn.fed.server | INFO | server | round 87/300 | train_loss=0.1801 | val_ap=0.3095 | best_val_ap=0.3095 @ round 87 | patience=0/20 | converged=False
+2026-12-11 18:19:47 | fedgnn.fed.server | INFO | server | round 88/300 | train_loss=0.1796 | val_ap=0.3109 | best_val_ap=0.3109 @ round 88 | patience=0/20 | converged=False
+2026-12-11 18:22:21 | fedgnn.fed.server | INFO | server | round 89/300 | train_loss=0.1801 | val_ap=0.3110 | best_val_ap=0.3110 @ round 89 | patience=0/20 | converged=False
+2026-12-11 18:24:58 | fedgnn.fed.server | INFO | server | round 90/300 | train_loss=0.1793 | val_ap=0.3109 | best_val_ap=0.3110 @ round 89 | patience=1/20 | converged=False
+2026-12-11 18:27:44 | fedgnn.fed.server | INFO | server | round 91/300 | train_loss=0.1782 | val_ap=0.3113 | best_val_ap=0.3113 @ round 91 | patience=0/20 | converged=False
+2026-12-11 18:30:19 | fedgnn.fed.server | INFO | server | round 92/300 | train_loss=0.1777 | val_ap=0.3121 | best_val_ap=0.3121 @ round 92 | patience=0/20 | converged=False
+2026-12-11 18:32:50 | fedgnn.fed.server | INFO | server | round 93/300 | train_loss=0.1768 | val_ap=0.3126 | best_val_ap=0.3126 @ round 93 | patience=0/20 | converged=False
+2026-12-11 18:35:21 | fedgnn.fed.server | INFO | server | round 94/300 | train_loss=0.1769 | val_ap=0.3112 | best_val_ap=0.3126 @ round 93 | patience=1/20 | converged=False
+2026-12-11 18:37:52 | fedgnn.fed.server | INFO | server | round 95/300 | train_loss=0.1773 | val_ap=0.3140 | best_val_ap=0.3140 @ round 95 | patience=0/20 | converged=False
+2026-12-11 18:40:23 | fedgnn.fed.server | INFO | server | round 96/300 | train_loss=0.1786 | val_ap=0.3143 | best_val_ap=0.3143 @ round 96 | patience=0/20 | converged=False
+2026-12-11 18:42:54 | fedgnn.fed.server | INFO | server | round 97/300 | train_loss=0.1779 | val_ap=0.3156 | best_val_ap=0.3156 @ round 97 | patience=0/20 | converged=False
+2026-12-11 18:45:32 | fedgnn.fed.server | INFO | server | round 98/300 | train_loss=0.1770 | val_ap=0.3139 | best_val_ap=0.3156 @ round 97 | patience=1/20 | converged=False
+2026-12-11 18:48:08 | fedgnn.fed.server | INFO | server | round 99/300 | train_loss=0.1770 | val_ap=0.3159 | best_val_ap=0.3159 @ round 99 | patience=0/20 | converged=False
+2026-12-11 18:50:45 | fedgnn.fed.server | INFO | server | round 100/300 | train_loss=0.1767 | val_ap=0.3166 | best_val_ap=0.3166 @ round 100 | patience=0/20 | converged=False
+2026-12-11 18:53:19 | fedgnn.fed.server | INFO | server | round 101/300 | train_loss=0.1759 | val_ap=0.3169 | best_val_ap=0.3169 @ round 101 | patience=0/20 | converged=False
+2026-12-11 18:55:54 | fedgnn.fed.server | INFO | server | round 102/300 | train_loss=0.1764 | val_ap=0.3155 | best_val_ap=0.3169 @ round 101 | patience=1/20 | converged=False
+2026-12-11 18:58:31 | fedgnn.fed.server | INFO | server | round 103/300 | train_loss=0.1751 | val_ap=0.3174 | best_val_ap=0.3174 @ round 103 | patience=0/20 | converged=False
+2026-12-11 19:00:57 | fedgnn.fed.server | INFO | server | round 104/300 | train_loss=0.1759 | val_ap=0.3191 | best_val_ap=0.3191 @ round 104 | patience=0/20 | converged=False
+2026-12-11 19:03:16 | fedgnn.fed.server | INFO | server | round 105/300 | train_loss=0.1756 | val_ap=0.3199 | best_val_ap=0.3199 @ round 105 | patience=0/20 | converged=False
+2026-12-11 19:05:50 | fedgnn.fed.server | INFO | server | round 106/300 | train_loss=0.1762 | val_ap=0.3213 | best_val_ap=0.3213 @ round 106 | patience=0/20 | converged=False
+2026-12-11 19:08:23 | fedgnn.fed.server | INFO | server | round 107/300 | train_loss=0.1755 | val_ap=0.3204 | best_val_ap=0.3213 @ round 106 | patience=1/20 | converged=False
+2026-12-11 19:10:53 | fedgnn.fed.server | INFO | server | round 108/300 | train_loss=0.1744 | val_ap=0.3214 | best_val_ap=0.3214 @ round 108 | patience=0/20 | converged=False
+2026-12-11 19:13:24 | fedgnn.fed.server | INFO | server | round 109/300 | train_loss=0.1762 | val_ap=0.3215 | best_val_ap=0.3215 @ round 109 | patience=0/20 | converged=False
+2026-12-11 19:15:55 | fedgnn.fed.server | INFO | server | round 110/300 | train_loss=0.1742 | val_ap=0.3226 | best_val_ap=0.3226 @ round 110 | patience=0/20 | converged=False
+2026-12-11 19:18:27 | fedgnn.fed.server | INFO | server | round 111/300 | train_loss=0.1745 | val_ap=0.3226 | best_val_ap=0.3226 @ round 110 | patience=1/20 | converged=False
+2026-12-11 19:21:01 | fedgnn.fed.server | INFO | server | round 112/300 | train_loss=0.1749 | val_ap=0.3219 | best_val_ap=0.3226 @ round 110 | patience=2/20 | converged=False
+2026-12-11 19:23:34 | fedgnn.fed.server | INFO | server | round 113/300 | train_loss=0.1729 | val_ap=0.3249 | best_val_ap=0.3249 @ round 113 | patience=0/20 | converged=False
+2026-12-11 19:26:00 | fedgnn.fed.server | INFO | server | round 114/300 | train_loss=0.1743 | val_ap=0.3259 | best_val_ap=0.3259 @ round 114 | patience=0/20 | converged=False
+2026-12-11 19:28:32 | fedgnn.fed.server | INFO | server | round 115/300 | train_loss=0.1746 | val_ap=0.3260 | best_val_ap=0.3260 @ round 115 | patience=0/20 | converged=False
+2026-12-11 19:31:04 | fedgnn.fed.server | INFO | server | round 116/300 | train_loss=0.1744 | val_ap=0.3259 | best_val_ap=0.3260 @ round 115 | patience=1/20 | converged=False
+2026-12-11 19:33:37 | fedgnn.fed.server | INFO | server | round 117/300 | train_loss=0.1753 | val_ap=0.3264 | best_val_ap=0.3264 @ round 117 | patience=0/20 | converged=False
+2026-12-11 19:36:09 | fedgnn.fed.server | INFO | server | round 118/300 | train_loss=0.1728 | val_ap=0.3275 | best_val_ap=0.3275 @ round 118 | patience=0/20 | converged=False
+2026-12-11 19:38:40 | fedgnn.fed.server | INFO | server | round 119/300 | train_loss=0.1730 | val_ap=0.3283 | best_val_ap=0.3283 @ round 119 | patience=0/20 | converged=False
+2026-12-11 19:41:11 | fedgnn.fed.server | INFO | server | round 120/300 | train_loss=0.1734 | val_ap=0.3276 | best_val_ap=0.3283 @ round 119 | patience=1/20 | converged=False
+2026-12-11 19:43:44 | fedgnn.fed.server | INFO | server | round 121/300 | train_loss=0.1721 | val_ap=0.3272 | best_val_ap=0.3283 @ round 119 | patience=2/20 | converged=False
+2026-12-11 19:46:16 | fedgnn.fed.server | INFO | server | round 122/300 | train_loss=0.1719 | val_ap=0.3308 | best_val_ap=0.3308 @ round 122 | patience=0/20 | converged=False
+2026-12-11 19:48:47 | fedgnn.fed.server | INFO | server | round 123/300 | train_loss=0.1725 | val_ap=0.3305 | best_val_ap=0.3308 @ round 122 | patience=1/20 | converged=False
+2026-12-11 19:51:19 | fedgnn.fed.server | INFO | server | round 124/300 | train_loss=0.1717 | val_ap=0.3299 | best_val_ap=0.3308 @ round 122 | patience=2/20 | converged=False
+2026-12-11 19:53:53 | fedgnn.fed.server | INFO | server | round 125/300 | train_loss=0.1720 | val_ap=0.3304 | best_val_ap=0.3308 @ round 122 | patience=3/20 | converged=False
+2026-12-11 19:56:29 | fedgnn.fed.server | INFO | server | round 126/300 | train_loss=0.1708 | val_ap=0.3316 | best_val_ap=0.3316 @ round 126 | patience=0/20 | converged=False
+2026-12-11 19:59:05 | fedgnn.fed.server | INFO | server | round 127/300 | train_loss=0.1737 | val_ap=0.3322 | best_val_ap=0.3322 @ round 127 | patience=0/20 | converged=False
+2026-12-11 20:01:39 | fedgnn.fed.server | INFO | server | round 128/300 | train_loss=0.1724 | val_ap=0.3333 | best_val_ap=0.3333 @ round 128 | patience=0/20 | converged=False
+2026-12-11 20:04:10 | fedgnn.fed.server | INFO | server | round 129/300 | train_loss=0.1725 | val_ap=0.3342 | best_val_ap=0.3342 @ round 129 | patience=0/20 | converged=False
+2026-12-11 20:06:43 | fedgnn.fed.server | INFO | server | round 130/300 | train_loss=0.1718 | val_ap=0.3337 | best_val_ap=0.3342 @ round 129 | patience=1/20 | converged=False
+2026-12-11 20:09:17 | fedgnn.fed.server | INFO | server | round 131/300 | train_loss=0.1704 | val_ap=0.3347 | best_val_ap=0.3347 @ round 131 | patience=0/20 | converged=False
+2026-12-11 20:11:51 | fedgnn.fed.server | INFO | server | round 132/300 | train_loss=0.1717 | val_ap=0.3356 | best_val_ap=0.3356 @ round 132 | patience=0/20 | converged=False
+2026-12-11 20:14:26 | fedgnn.fed.server | INFO | server | round 133/300 | train_loss=0.1703 | val_ap=0.3353 | best_val_ap=0.3356 @ round 132 | patience=1/20 | converged=False
+2026-12-11 20:16:59 | fedgnn.fed.server | INFO | server | round 134/300 | train_loss=0.1705 | val_ap=0.3346 | best_val_ap=0.3356 @ round 132 | patience=2/20 | converged=False
+2026-12-11 20:19:32 | fedgnn.fed.server | INFO | server | round 135/300 | train_loss=0.1712 | val_ap=0.3364 | best_val_ap=0.3364 @ round 135 | patience=0/20 | converged=False
+2026-12-11 20:22:07 | fedgnn.fed.server | INFO | server | round 136/300 | train_loss=0.1712 | val_ap=0.3369 | best_val_ap=0.3369 @ round 136 | patience=0/20 | converged=False
+2026-12-11 20:24:40 | fedgnn.fed.server | INFO | server | round 137/300 | train_loss=0.1701 | val_ap=0.3384 | best_val_ap=0.3384 @ round 137 | patience=0/20 | converged=False
+2026-12-11 20:27:12 | fedgnn.fed.server | INFO | server | round 138/300 | train_loss=0.1708 | val_ap=0.3378 | best_val_ap=0.3384 @ round 137 | patience=1/20 | converged=False
+2026-12-11 20:29:44 | fedgnn.fed.server | INFO | server | round 139/300 | train_loss=0.1716 | val_ap=0.3396 | best_val_ap=0.3396 @ round 139 | patience=0/20 | converged=False
+2026-12-11 20:32:17 | fedgnn.fed.server | INFO | server | round 140/300 | train_loss=0.1708 | val_ap=0.3394 | best_val_ap=0.3396 @ round 139 | patience=1/20 | converged=False
+2026-12-11 20:34:49 | fedgnn.fed.server | INFO | server | round 141/300 | train_loss=0.1696 | val_ap=0.3409 | best_val_ap=0.3409 @ round 141 | patience=0/20 | converged=False
+2026-12-11 20:37:21 | fedgnn.fed.server | INFO | server | round 142/300 | train_loss=0.1689 | val_ap=0.3397 | best_val_ap=0.3409 @ round 141 | patience=1/20 | converged=False
+2026-12-11 20:39:53 | fedgnn.fed.server | INFO | server | round 143/300 | train_loss=0.1707 | val_ap=0.3416 | best_val_ap=0.3416 @ round 143 | patience=0/20 | converged=False
+2026-12-11 20:42:25 | fedgnn.fed.server | INFO | server | round 144/300 | train_loss=0.1698 | val_ap=0.3409 | best_val_ap=0.3416 @ round 143 | patience=1/20 | converged=False
+2026-12-11 20:44:57 | fedgnn.fed.server | INFO | server | round 145/300 | train_loss=0.1698 | val_ap=0.3442 | best_val_ap=0.3442 @ round 145 | patience=0/20 | converged=False
+2026-12-11 20:47:29 | fedgnn.fed.server | INFO | server | round 146/300 | train_loss=0.1690 | val_ap=0.3431 | best_val_ap=0.3442 @ round 145 | patience=1/20 | converged=False
+2026-12-11 20:50:01 | fedgnn.fed.server | INFO | server | round 147/300 | train_loss=0.1705 | val_ap=0.3428 | best_val_ap=0.3442 @ round 145 | patience=2/20 | converged=False
+2026-12-11 20:52:33 | fedgnn.fed.server | INFO | server | round 148/300 | train_loss=0.1676 | val_ap=0.3426 | best_val_ap=0.3442 @ round 145 | patience=3/20 | converged=False
+2026-12-11 20:55:05 | fedgnn.fed.server | INFO | server | round 149/300 | train_loss=0.1689 | val_ap=0.3442 | best_val_ap=0.3442 @ round 145 | patience=4/20 | converged=False
+2026-12-11 20:57:38 | fedgnn.fed.server | INFO | server | round 150/300 | train_loss=0.1696 | val_ap=0.3435 | best_val_ap=0.3442 @ round 145 | patience=5/20 | converged=False
+2026-12-11 21:00:12 | fedgnn.fed.server | INFO | server | round 151/300 | train_loss=0.1680 | val_ap=0.3451 | best_val_ap=0.3451 @ round 151 | patience=0/20 | converged=False
+2026-12-11 21:02:45 | fedgnn.fed.server | INFO | server | round 152/300 | train_loss=0.1687 | val_ap=0.3445 | best_val_ap=0.3451 @ round 151 | patience=1/20 | converged=False
+2026-12-11 21:05:18 | fedgnn.fed.server | INFO | server | round 153/300 | train_loss=0.1681 | val_ap=0.3461 | best_val_ap=0.3461 @ round 153 | patience=0/20 | converged=False
+2026-12-11 21:07:51 | fedgnn.fed.server | INFO | server | round 154/300 | train_loss=0.1686 | val_ap=0.3468 | best_val_ap=0.3468 @ round 154 | patience=0/20 | converged=False
+2026-12-11 21:10:24 | fedgnn.fed.server | INFO | server | round 155/300 | train_loss=0.1684 | val_ap=0.3475 | best_val_ap=0.3475 @ round 155 | patience=0/20 | converged=False
+2026-12-11 21:12:56 | fedgnn.fed.server | INFO | server | round 156/300 | train_loss=0.1690 | val_ap=0.3477 | best_val_ap=0.3477 @ round 156 | patience=0/20 | converged=False
+2026-12-11 21:15:28 | fedgnn.fed.server | INFO | server | round 157/300 | train_loss=0.1681 | val_ap=0.3470 | best_val_ap=0.3477 @ round 156 | patience=1/20 | converged=False
+2026-12-11 21:18:01 | fedgnn.fed.server | INFO | server | round 158/300 | train_loss=0.1677 | val_ap=0.3478 | best_val_ap=0.3477 @ round 156 | patience=2/20 | converged=False
+2026-12-11 21:20:33 | fedgnn.fed.server | INFO | server | round 159/300 | train_loss=0.1678 | val_ap=0.3496 | best_val_ap=0.3496 @ round 159 | patience=0/20 | converged=False
+2026-12-11 21:23:05 | fedgnn.fed.server | INFO | server | round 160/300 | train_loss=0.1688 | val_ap=0.3480 | best_val_ap=0.3496 @ round 159 | patience=1/20 | converged=False
+2026-12-11 21:25:36 | fedgnn.fed.server | INFO | server | round 161/300 | train_loss=0.1684 | val_ap=0.3497 | best_val_ap=0.3496 @ round 159 | patience=2/20 | converged=False
+2026-12-11 21:28:08 | fedgnn.fed.server | INFO | server | round 162/300 | train_loss=0.1667 | val_ap=0.3471 | best_val_ap=0.3496 @ round 159 | patience=3/20 | converged=False
+2026-12-11 21:30:40 | fedgnn.fed.server | INFO | server | round 163/300 | train_loss=0.1669 | val_ap=0.3484 | best_val_ap=0.3496 @ round 159 | patience=4/20 | converged=False
+2026-12-11 21:33:12 | fedgnn.fed.server | INFO | server | round 164/300 | train_loss=0.1667 | val_ap=0.3490 | best_val_ap=0.3496 @ round 159 | patience=5/20 | converged=False
+2026-12-11 21:35:44 | fedgnn.fed.server | INFO | server | round 165/300 | train_loss=0.1678 | val_ap=0.3488 | best_val_ap=0.3496 @ round 159 | patience=6/20 | converged=False
+2026-12-11 21:38:15 | fedgnn.fed.server | INFO | server | round 166/300 | train_loss=0.1682 | val_ap=0.3501 | best_val_ap=0.3501 @ round 166 | patience=0/20 | converged=False
+2026-12-11 21:40:47 | fedgnn.fed.server | INFO | server | round 167/300 | train_loss=0.1675 | val_ap=0.3511 | best_val_ap=0.3511 @ round 167 | patience=0/20 | converged=False
+2026-12-11 21:43:19 | fedgnn.fed.server | INFO | server | round 168/300 | train_loss=0.1671 | val_ap=0.3508 | best_val_ap=0.3511 @ round 167 | patience=1/20 | converged=False
+2026-12-11 21:45:50 | fedgnn.fed.server | INFO | server | round 169/300 | train_loss=0.1675 | val_ap=0.3508 | best_val_ap=0.3511 @ round 167 | patience=2/20 | converged=False
+2026-12-11 21:48:22 | fedgnn.fed.server | INFO | server | round 170/300 | train_loss=0.1662 | val_ap=0.3514 | best_val_ap=0.3514 @ round 170 | patience=0/20 | converged=False
+2026-12-11 21:50:52 | fedgnn.fed.server | INFO | server | round 171/300 | train_loss=0.1660 | val_ap=0.3533 | best_val_ap=0.3533 @ round 171 | patience=0/20 | converged=False
+2026-12-11 21:53:25 | fedgnn.fed.server | INFO | server | round 172/300 | train_loss=0.1678 | val_ap=0.3516 | best_val_ap=0.3533 @ round 171 | patience=1/20 | converged=False
+2026-12-11 21:55:56 | fedgnn.fed.server | INFO | server | round 173/300 | train_loss=0.1652 | val_ap=0.3525 | best_val_ap=0.3533 @ round 171 | patience=2/20 | converged=False
+2026-12-11 21:58:29 | fedgnn.fed.server | INFO | server | round 174/300 | train_loss=0.1659 | val_ap=0.3523 | best_val_ap=0.3533 @ round 171 | patience=3/20 | converged=False
+2026-12-11 22:01:00 | fedgnn.fed.server | INFO | server | round 175/300 | train_loss=0.1658 | val_ap=0.3504 | best_val_ap=0.3533 @ round 171 | patience=4/20 | converged=False
+2026-12-11 22:03:31 | fedgnn.fed.server | INFO | server | round 176/300 | train_loss=0.1665 | val_ap=0.3527 | best_val_ap=0.3533 @ round 171 | patience=5/20 | converged=False
+2026-12-11 22:06:02 | fedgnn.fed.server | INFO | server | round 177/300 | train_loss=0.1655 | val_ap=0.3537 | best_val_ap=0.3537 @ round 177 | patience=0/20 | converged=False
+2026-12-11 22:08:35 | fedgnn.fed.server | INFO | server | round 178/300 | train_loss=0.1661 | val_ap=0.3537 | best_val_ap=0.3537 @ round 177 | patience=1/20 | converged=False
+2026-12-11 22:11:07 | fedgnn.fed.server | INFO | server | round 179/300 | train_loss=0.1654 | val_ap=0.3533 | best_val_ap=0.3537 @ round 177 | patience=2/20 | converged=False
+2026-12-11 22:13:39 | fedgnn.fed.server | INFO | server | round 180/300 | train_loss=0.1658 | val_ap=0.3533 | best_val_ap=0.3537 @ round 177 | patience=3/20 | converged=False
+2026-12-11 22:16:11 | fedgnn.fed.server | INFO | server | round 181/300 | train_loss=0.1649 | val_ap=0.3549 | best_val_ap=0.3549 @ round 181 | patience=0/20 | converged=False
+2026-12-11 22:18:44 | fedgnn.fed.server | INFO | server | round 182/300 | train_loss=0.1647 | val_ap=0.3567 | best_val_ap=0.3567 @ round 182 | patience=0/20 | converged=False
+2026-12-11 22:21:15 | fedgnn.fed.server | INFO | server | round 183/300 | train_loss=0.1658 | val_ap=0.3545 | best_val_ap=0.3567 @ round 182 | patience=1/20 | converged=False
+2026-12-11 22:23:47 | fedgnn.fed.server | INFO | server | round 184/300 | train_loss=0.1653 | val_ap=0.3555 | best_val_ap=0.3567 @ round 182 | patience=2/20 | converged=False
+2026-12-11 22:26:18 | fedgnn.fed.server | INFO | server | round 185/300 | train_loss=0.1653 | val_ap=0.3552 | best_val_ap=0.3567 @ round 182 | patience=3/20 | converged=False
+2026-12-11 22:28:50 | fedgnn.fed.server | INFO | server | round 186/300 | train_loss=0.1642 | val_ap=0.3557 | best_val_ap=0.3567 @ round 182 | patience=4/20 | converged=False
+2026-12-11 22:31:24 | fedgnn.fed.server | INFO | server | round 187/300 | train_loss=0.1656 | val_ap=0.3566 | best_val_ap=0.3567 @ round 182 | patience=5/20 | converged=False
+2026-12-11 22:33:55 | fedgnn.fed.server | INFO | server | round 188/300 | train_loss=0.1654 | val_ap=0.3578 | best_val_ap=0.3578 @ round 188 | patience=0/20 | converged=False
+2026-12-11 22:36:25 | fedgnn.fed.server | INFO | server | round 189/300 | train_loss=0.1637 | val_ap=0.3567 | best_val_ap=0.3578 @ round 188 | patience=1/20 | converged=False
+2026-12-11 22:38:53 | fedgnn.fed.server | INFO | server | round 190/300 | train_loss=0.1642 | val_ap=0.3557 | best_val_ap=0.3578 @ round 188 | patience=2/20 | converged=False
+2026-12-11 22:41:22 | fedgnn.fed.server | INFO | server | round 191/300 | train_loss=0.1650 | val_ap=0.3579 | best_val_ap=0.3578 @ round 188 | patience=3/20 | converged=False
+2026-12-11 22:43:53 | fedgnn.fed.server | INFO | server | round 192/300 | train_loss=0.1640 | val_ap=0.3573 | best_val_ap=0.3578 @ round 188 | patience=4/20 | converged=False
+2026-12-11 22:46:18 | fedgnn.fed.server | INFO | server | round 193/300 | train_loss=0.1645 | val_ap=0.3582 | best_val_ap=0.3582 @ round 193 | patience=0/20 | converged=False
+2026-12-11 22:48:42 | fedgnn.fed.server | INFO | server | round 194/300 | train_loss=0.1643 | val_ap=0.3594 | best_val_ap=0.3594 @ round 194 | patience=0/20 | converged=False
+2026-12-11 22:51:08 | fedgnn.fed.server | INFO | server | round 195/300 | train_loss=0.1643 | val_ap=0.3580 | best_val_ap=0.3594 @ round 194 | patience=1/20 | converged=False
+2026-12-11 22:53:33 | fedgnn.fed.server | INFO | server | round 196/300 | train_loss=0.1652 | val_ap=0.3604 | best_val_ap=0.3604 @ round 196 | patience=0/20 | converged=False
+2026-12-11 22:55:56 | fedgnn.fed.server | INFO | server | round 197/300 | train_loss=0.1640 | val_ap=0.3609 | best_val_ap=0.3609 @ round 197 | patience=0/20 | converged=False
+2026-12-11 22:58:24 | fedgnn.fed.server | INFO | server | round 198/300 | train_loss=0.1640 | val_ap=0.3603 | best_val_ap=0.3609 @ round 197 | patience=1/20 | converged=False
+2026-12-11 23:00:53 | fedgnn.fed.server | INFO | server | round 199/300 | train_loss=0.1629 | val_ap=0.3601 | best_val_ap=0.3609 @ round 197 | patience=2/20 | converged=False
+2026-12-11 23:03:22 | fedgnn.fed.server | INFO | server | round 200/300 | train_loss=0.1653 | val_ap=0.3609 | best_val_ap=0.3609 @ round 197 | patience=3/20 | converged=False
+2026-12-11 23:05:51 | fedgnn.fed.server | INFO | server | round 201/300 | train_loss=0.1636 | val_ap=0.3615 | best_val_ap=0.3615 @ round 201 | patience=0/20 | converged=False
+2026-12-11 23:08:18 | fedgnn.fed.server | INFO | server | round 202/300 | train_loss=0.1644 | val_ap=0.3609 | best_val_ap=0.3615 @ round 201 | patience=1/20 | converged=False
+2026-12-11 23:10:46 | fedgnn.fed.server | INFO | server | round 203/300 | train_loss=0.1629 | val_ap=0.3615 | best_val_ap=0.3615 @ round 201 | patience=2/20 | converged=False
+2026-12-11 23:13:14 | fedgnn.fed.server | INFO | server | round 204/300 | train_loss=0.1637 | val_ap=0.3623 | best_val_ap=0.3623 @ round 204 | patience=0/20 | converged=False
+2026-12-11 23:15:46 | fedgnn.fed.server | INFO | server | round 205/300 | train_loss=0.1630 | val_ap=0.3605 | best_val_ap=0.3623 @ round 204 | patience=1/20 | converged=False
+2026-12-11 23:18:16 | fedgnn.fed.server | INFO | server | round 206/300 | train_loss=0.1629 | val_ap=0.3597 | best_val_ap=0.3623 @ round 204 | patience=2/20 | converged=False
+2026-12-11 23:20:46 | fedgnn.fed.server | INFO | server | round 207/300 | train_loss=0.1631 | val_ap=0.3613 | best_val_ap=0.3623 @ round 204 | patience=3/20 | converged=False
+2026-12-11 23:23:17 | fedgnn.fed.server | INFO | server | round 208/300 | train_loss=0.1621 | val_ap=0.3629 | best_val_ap=0.3629 @ round 208 | patience=0/20 | converged=False
+2026-12-11 23:25:44 | fedgnn.fed.server | INFO | server | round 209/300 | train_loss=0.1633 | val_ap=0.3622 | best_val_ap=0.3629 @ round 208 | patience=1/20 | converged=False
+2026-12-11 23:28:11 | fedgnn.fed.server | INFO | server | round 210/300 | train_loss=0.1633 | val_ap=0.3623 | best_val_ap=0.3629 @ round 208 | patience=2/20 | converged=False
+2026-12-11 23:30:36 | fedgnn.fed.server | INFO | server | round 211/300 | train_loss=0.1628 | val_ap=0.3629 | best_val_ap=0.3629 @ round 208 | patience=3/20 | converged=False
+2026-12-11 23:32:59 | fedgnn.fed.server | INFO | server | round 212/300 | train_loss=0.1620 | val_ap=0.3639 | best_val_ap=0.3639 @ round 212 | patience=0/20 | converged=False
+2026-12-11 23:35:20 | fedgnn.fed.server | INFO | server | round 213/300 | train_loss=0.1625 | val_ap=0.3633 | best_val_ap=0.3639 @ round 212 | patience=1/20 | converged=False
+2026-12-11 23:37:47 | fedgnn.fed.server | INFO | server | round 214/300 | train_loss=0.1622 | val_ap=0.3641 | best_val_ap=0.3641 @ round 214 | patience=0/20 | converged=False
+2026-12-11 23:40:12 | fedgnn.fed.server | INFO | server | round 215/300 | train_loss=0.1631 | val_ap=0.3633 | best_val_ap=0.3641 @ round 214 | patience=1/20 | converged=False
+2026-12-11 23:42:37 | fedgnn.fed.server | INFO | server | round 216/300 | train_loss=0.1607 | val_ap=0.3626 | best_val_ap=0.3641 @ round 214 | patience=2/20 | converged=False
+2026-12-11 23:45:02 | fedgnn.fed.server | INFO | server | round 217/300 | train_loss=0.1624 | val_ap=0.3637 | best_val_ap=0.3641 @ round 214 | patience=3/20 | converged=False
+2026-12-11 23:47:28 | fedgnn.fed.server | INFO | server | round 218/300 | train_loss=0.1630 | val_ap=0.3637 | best_val_ap=0.3641 @ round 214 | patience=4/20 | converged=False
+2026-12-11 23:49:56 | fedgnn.fed.server | INFO | server | round 219/300 | train_loss=0.1625 | val_ap=0.3644 | best_val_ap=0.3644 @ round 219 | patience=0/20 | converged=False
+2026-12-11 23:52:22 | fedgnn.fed.server | INFO | server | round 220/300 | train_loss=0.1620 | val_ap=0.3642 | best_val_ap=0.3644 @ round 219 | patience=1/20 | converged=False
+2026-12-11 23:54:49 | fedgnn.fed.server | INFO | server | round 221/300 | train_loss=0.1623 | val_ap=0.3644 | best_val_ap=0.3644 @ round 219 | patience=2/20 | converged=False
+2026-12-11 23:57:15 | fedgnn.fed.server | INFO | server | round 222/300 | train_loss=0.1623 | val_ap=0.3643 | best_val_ap=0.3644 @ round 219 | patience=3/20 | converged=False
+2026-12-11 23:59:46 | fedgnn.fed.server | INFO | server | round 223/300 | train_loss=0.1632 | val_ap=0.3664 | best_val_ap=0.3664 @ round 223 | patience=0/20 | converged=False
+2026-12-12 00:02:16 | fedgnn.fed.server | INFO | server | round 224/300 | train_loss=0.1608 | val_ap=0.3672 | best_val_ap=0.3672 @ round 224 | patience=0/20 | converged=False
+2026-12-12 00:04:38 | fedgnn.fed.server | INFO | server | round 225/300 | train_loss=0.1614 | val_ap=0.3647 | best_val_ap=0.3672 @ round 224 | patience=1/20 | converged=False
+2026-12-12 00:06:54 | fedgnn.fed.server | INFO | server | round 226/300 | train_loss=0.1611 | val_ap=0.3645 | best_val_ap=0.3672 @ round 224 | patience=2/20 | converged=False
+2026-12-12 00:09:10 | fedgnn.fed.server | INFO | server | round 227/300 | train_loss=0.1604 | val_ap=0.3632 | best_val_ap=0.3672 @ round 224 | patience=3/20 | converged=False
+2026-12-12 00:11:25 | fedgnn.fed.server | INFO | server | round 228/300 | train_loss=0.1614 | val_ap=0.3664 | best_val_ap=0.3672 @ round 224 | patience=4/20 | converged=False
+2026-12-12 00:13:43 | fedgnn.fed.server | INFO | server | round 229/300 | train_loss=0.1622 | val_ap=0.3648 | best_val_ap=0.3672 @ round 224 | patience=5/20 | converged=False
+2026-12-12 00:15:55 | fedgnn.fed.server | INFO | server | round 230/300 | train_loss=0.1619 | val_ap=0.3650 | best_val_ap=0.3672 @ round 224 | patience=6/20 | converged=False
+2026-12-12 00:18:14 | fedgnn.fed.server | INFO | server | round 231/300 | train_loss=0.1619 | val_ap=0.3659 | best_val_ap=0.3672 @ round 224 | patience=7/20 | converged=False
+2026-12-12 00:20:29 | fedgnn.fed.server | INFO | server | round 232/300 | train_loss=0.1612 | val_ap=0.3652 | best_val_ap=0.3672 @ round 224 | patience=8/20 | converged=False
+2026-12-12 00:22:47 | fedgnn.fed.server | INFO | server | round 233/300 | train_loss=0.1605 | val_ap=0.3661 | best_val_ap=0.3672 @ round 224 | patience=9/20 | converged=False
+2026-12-12 00:25:10 | fedgnn.fed.server | INFO | server | round 234/300 | train_loss=0.1609 | val_ap=0.3669 | best_val_ap=0.3672 @ round 224 | patience=10/20 | converged=False
+2026-12-12 00:27:31 | fedgnn.fed.server | INFO | server | round 235/300 | train_loss=0.1601 | val_ap=0.3680 | best_val_ap=0.3680 @ round 235 | patience=0/20 | converged=False
+2026-12-12 00:29:55 | fedgnn.fed.server | INFO | server | round 236/300 | train_loss=0.1604 | val_ap=0.3659 | best_val_ap=0.3680 @ round 235 | patience=1/20 | converged=False
+2026-12-12 00:32:20 | fedgnn.fed.server | INFO | server | round 237/300 | train_loss=0.1604 | val_ap=0.3691 | best_val_ap=0.3691 @ round 237 | patience=0/20 | converged=False
+2026-12-12 00:34:53 | fedgnn.fed.server | INFO | server | round 238/300 | train_loss=0.1611 | val_ap=0.3660 | best_val_ap=0.3691 @ round 237 | patience=1/20 | converged=False
+2026-12-12 00:37:25 | fedgnn.fed.server | INFO | server | round 239/300 | train_loss=0.1607 | val_ap=0.3673 | best_val_ap=0.3691 @ round 237 | patience=2/20 | converged=False
+2026-12-12 00:39:58 | fedgnn.fed.server | INFO | server | round 240/300 | train_loss=0.1599 | val_ap=0.3658 | best_val_ap=0.3691 @ round 237 | patience=3/20 | converged=False
+2026-12-12 00:42:33 | fedgnn.fed.server | INFO | server | round 241/300 | train_loss=0.1611 | val_ap=0.3646 | best_val_ap=0.3691 @ round 237 | patience=4/20 | converged=False
+2026-12-12 00:45:07 | fedgnn.fed.server | INFO | server | round 242/300 | train_loss=0.1596 | val_ap=0.3678 | best_val_ap=0.3691 @ round 237 | patience=5/20 | converged=False
+2026-12-12 00:47:41 | fedgnn.fed.server | INFO | server | round 243/300 | train_loss=0.1607 | val_ap=0.3672 | best_val_ap=0.3691 @ round 237 | patience=6/20 | converged=False
+2026-12-12 00:50:16 | fedgnn.fed.server | INFO | server | round 244/300 | train_loss=0.1604 | val_ap=0.3670 | best_val_ap=0.3691 @ round 237 | patience=7/20 | converged=False
+2026-12-12 00:52:50 | fedgnn.fed.server | INFO | server | round 245/300 | train_loss=0.1603 | val_ap=0.3698 | best_val_ap=0.3698 @ round 245 | patience=0/20 | converged=False
+2026-12-12 00:55:22 | fedgnn.fed.server | INFO | server | round 246/300 | train_loss=0.1602 | val_ap=0.3693 | best_val_ap=0.3698 @ round 245 | patience=1/20 | converged=False
+2026-12-12 00:57:56 | fedgnn.fed.server | INFO | server | round 247/300 | train_loss=0.1594 | val_ap=0.3691 | best_val_ap=0.3698 @ round 245 | patience=2/20 | converged=False
+2026-12-12 01:00:29 | fedgnn.fed.server | INFO | server | round 248/300 | train_loss=0.1600 | val_ap=0.3675 | best_val_ap=0.3698 @ round 245 | patience=3/20 | converged=False
+2026-12-12 01:03:01 | fedgnn.fed.server | INFO | server | round 249/300 | train_loss=0.1600 | val_ap=0.3674 | best_val_ap=0.3698 @ round 245 | patience=4/20 | converged=False
+2026-12-12 01:05:33 | fedgnn.fed.server | INFO | server | round 250/300 | train_loss=0.1603 | val_ap=0.3671 | best_val_ap=0.3698 @ round 245 | patience=5/20 | converged=False
+2026-12-12 01:08:01 | fedgnn.fed.server | INFO | server | round 251/300 | train_loss=0.1604 | val_ap=0.3677 | best_val_ap=0.3698 @ round 245 | patience=6/20 | converged=False
+2026-12-12 01:10:34 | fedgnn.fed.server | INFO | server | round 252/300 | train_loss=0.1599 | val_ap=0.3674 | best_val_ap=0.3698 @ round 245 | patience=7/20 | converged=False
+2026-12-12 01:13:02 | fedgnn.fed.server | INFO | server | round 253/300 | train_loss=0.1609 | val_ap=0.3696 | best_val_ap=0.3698 @ round 245 | patience=8/20 | converged=False
+2026-12-12 01:15:31 | fedgnn.fed.server | INFO | server | round 254/300 | train_loss=0.1598 | val_ap=0.3681 | best_val_ap=0.3698 @ round 245 | patience=9/20 | converged=False
+2026-12-12 01:18:07 | fedgnn.fed.server | INFO | server | round 255/300 | train_loss=0.1593 | val_ap=0.3698 | best_val_ap=0.3698 @ round 245 | patience=10/20 | converged=False
+2026-12-12 01:20:38 | fedgnn.fed.server | INFO | server | round 256/300 | train_loss=0.1613 | val_ap=0.3709 | best_val_ap=0.3709 @ round 256 | patience=0/20 | converged=False
+2026-12-12 01:23:10 | fedgnn.fed.server | INFO | server | round 257/300 | train_loss=0.1590 | val_ap=0.3696 | best_val_ap=0.3709 @ round 256 | patience=1/20 | converged=False
+2026-12-12 01:25:42 | fedgnn.fed.server | INFO | server | round 258/300 | train_loss=0.1593 | val_ap=0.3688 | best_val_ap=0.3709 @ round 256 | patience=2/20 | converged=False
+2026-12-12 01:28:17 | fedgnn.fed.server | INFO | server | round 259/300 | train_loss=0.1603 | val_ap=0.3692 | best_val_ap=0.3709 @ round 256 | patience=3/20 | converged=False
+2026-12-12 01:30:56 | fedgnn.fed.server | INFO | server | round 260/300 | train_loss=0.1583 | val_ap=0.3702 | best_val_ap=0.3709 @ round 256 | patience=4/20 | converged=False
+2026-12-12 01:33:32 | fedgnn.fed.server | INFO | server | round 261/300 | train_loss=0.1598 | val_ap=0.3695 | best_val_ap=0.3709 @ round 256 | patience=5/20 | converged=False
+2026-12-12 01:36:08 | fedgnn.fed.server | INFO | server | round 262/300 | train_loss=0.1599 | val_ap=0.3686 | best_val_ap=0.3709 @ round 256 | patience=6/20 | converged=False
+2026-12-12 01:38:44 | fedgnn.fed.server | INFO | server | round 263/300 | train_loss=0.1595 | val_ap=0.3694 | best_val_ap=0.3709 @ round 256 | patience=7/20 | converged=False
+2026-12-12 01:41:21 | fedgnn.fed.server | INFO | server | round 264/300 | train_loss=0.1576 | val_ap=0.3690 | best_val_ap=0.3709 @ round 256 | patience=8/20 | converged=False
+2026-12-12 01:43:57 | fedgnn.fed.server | INFO | server | round 265/300 | train_loss=0.1596 | val_ap=0.3673 | best_val_ap=0.3709 @ round 256 | patience=9/20 | converged=False
+2026-12-12 01:46:34 | fedgnn.fed.server | INFO | server | round 266/300 | train_loss=0.1580 | val_ap=0.3712 | best_val_ap=0.3712 @ round 266 | patience=0/20 | converged=False
+2026-12-12 01:49:11 | fedgnn.fed.server | INFO | server | round 267/300 | train_loss=0.1579 | val_ap=0.3718 | best_val_ap=0.3718 @ round 267 | patience=0/20 | converged=False
+2026-12-12 01:51:49 | fedgnn.fed.server | INFO | server | round 268/300 | train_loss=0.1578 | val_ap=0.3711 | best_val_ap=0.3718 @ round 267 | patience=1/20 | converged=False
+2026-12-12 01:54:29 | fedgnn.fed.server | INFO | server | round 269/300 | train_loss=0.1594 | val_ap=0.3721 | best_val_ap=0.3721 @ round 269 | patience=0/20 | converged=False
+2026-12-12 01:57:06 | fedgnn.fed.server | INFO | server | round 270/300 | train_loss=0.1581 | val_ap=0.3724 | best_val_ap=0.3724 @ round 270 | patience=0/20 | converged=False
+2026-12-12 01:59:43 | fedgnn.fed.server | INFO | server | round 271/300 | train_loss=0.1593 | val_ap=0.3721 | best_val_ap=0.3724 @ round 270 | patience=1/20 | converged=False
+2026-12-12 02:02:19 | fedgnn.fed.server | INFO | server | round 272/300 | train_loss=0.1588 | val_ap=0.3714 | best_val_ap=0.3724 @ round 270 | patience=2/20 | converged=False
+2026-12-12 02:04:52 | fedgnn.fed.server | INFO | server | round 273/300 | train_loss=0.1581 | val_ap=0.3717 | best_val_ap=0.3724 @ round 270 | patience=3/20 | converged=False
+2026-12-12 02:07:28 | fedgnn.fed.server | INFO | server | round 274/300 | train_loss=0.1582 | val_ap=0.3708 | best_val_ap=0.3724 @ round 270 | patience=4/20 | converged=False
+2026-12-12 02:10:06 | fedgnn.fed.server | INFO | server | round 275/300 | train_loss=0.1580 | val_ap=0.3707 | best_val_ap=0.3724 @ round 270 | patience=5/20 | converged=False
+2026-12-12 02:12:41 | fedgnn.fed.server | INFO | server | round 276/300 | train_loss=0.1597 | val_ap=0.3722 | best_val_ap=0.3724 @ round 270 | patience=6/20 | converged=False
+2026-12-12 02:15:23 | fedgnn.fed.server | INFO | server | round 277/300 | train_loss=0.1586 | val_ap=0.3714 | best_val_ap=0.3724 @ round 270 | patience=7/20 | converged=False
+2026-12-12 02:18:00 | fedgnn.fed.server | INFO | server | round 278/300 | train_loss=0.1595 | val_ap=0.3719 | best_val_ap=0.3724 @ round 270 | patience=8/20 | converged=False
+2026-12-12 02:20:38 | fedgnn.fed.server | INFO | server | round 279/300 | train_loss=0.1581 | val_ap=0.3713 | best_val_ap=0.3724 @ round 270 | patience=9/20 | converged=False
+2026-12-12 02:23:16 | fedgnn.fed.server | INFO | server | round 280/300 | train_loss=0.1579 | val_ap=0.3717 | best_val_ap=0.3724 @ round 270 | patience=10/20 | converged=False
+2026-12-12 02:25:53 | fedgnn.fed.server | INFO | server | round 281/300 | train_loss=0.1577 | val_ap=0.3710 | best_val_ap=0.3724 @ round 270 | patience=11/20 | converged=False
+2026-12-12 02:28:28 | fedgnn.fed.server | INFO | server | round 282/300 | train_loss=0.1570 | val_ap=0.3744 | best_val_ap=0.3744 @ round 282 | patience=0/20 | converged=False
+2026-12-12 02:31:00 | fedgnn.fed.server | INFO | server | round 283/300 | train_loss=0.1586 | val_ap=0.3714 | best_val_ap=0.3744 @ round 282 | patience=1/20 | converged=False
+2026-12-12 02:33:33 | fedgnn.fed.server | INFO | server | round 284/300 | train_loss=0.1579 | val_ap=0.3730 | best_val_ap=0.3744 @ round 282 | patience=2/20 | converged=False
+2026-12-12 02:36:06 | fedgnn.fed.server | INFO | server | round 285/300 | train_loss=0.1591 | val_ap=0.3707 | best_val_ap=0.3744 @ round 282 | patience=3/20 | converged=False
+2026-12-12 02:38:36 | fedgnn.fed.server | INFO | server | round 286/300 | train_loss=0.1573 | val_ap=0.3733 | best_val_ap=0.3744 @ round 282 | patience=4/20 | converged=False
+2026-12-12 02:41:08 | fedgnn.fed.server | INFO | server | round 287/300 | train_loss=0.1593 | val_ap=0.3714 | best_val_ap=0.3744 @ round 282 | patience=5/20 | converged=False
+2026-12-12 02:43:41 | fedgnn.fed.server | INFO | server | round 288/300 | train_loss=0.1574 | val_ap=0.3707 | best_val_ap=0.3744 @ round 282 | patience=6/20 | converged=False
+2026-12-12 02:46:11 | fedgnn.fed.server | INFO | server | round 289/300 | train_loss=0.1586 | val_ap=0.3725 | best_val_ap=0.3744 @ round 282 | patience=7/20 | converged=False
+2026-12-12 02:48:42 | fedgnn.fed.server | INFO | server | round 290/300 | train_loss=0.1592 | val_ap=0.3723 | best_val_ap=0.3744 @ round 282 | patience=8/20 | converged=False
+2026-12-12 02:51:11 | fedgnn.fed.server | INFO | server | round 291/300 | train_loss=0.1581 | val_ap=0.3737 | best_val_ap=0.3744 @ round 282 | patience=9/20 | converged=False
+2026-12-12 02:53:40 | fedgnn.fed.server | INFO | server | round 292/300 | train_loss=0.1583 | val_ap=0.3749 | best_val_ap=0.3749 @ round 292 | patience=0/20 | converged=False
+2026-12-12 02:56:10 | fedgnn.fed.server | INFO | server | round 293/300 | train_loss=0.1574 | val_ap=0.3734 | best_val_ap=0.3749 @ round 292 | patience=1/20 | converged=False
+2026-12-12 02:58:42 | fedgnn.fed.server | INFO | server | round 294/300 | train_loss=0.1571 | val_ap=0.3728 | best_val_ap=0.3749 @ round 292 | patience=2/20 | converged=False
+2026-12-12 03:01:11 | fedgnn.fed.server | INFO | server | round 295/300 | train_loss=0.1579 | val_ap=0.3737 | best_val_ap=0.3749 @ round 292 | patience=3/20 | converged=False
+2026-12-12 03:03:41 | fedgnn.fed.server | INFO | server | round 296/300 | train_loss=0.1574 | val_ap=0.3739 | best_val_ap=0.3749 @ round 292 | patience=4/20 | converged=False
+2026-12-12 03:06:09 | fedgnn.fed.server | INFO | server | round 297/300 | train_loss=0.1581 | val_ap=0.3738 | best_val_ap=0.3749 @ round 292 | patience=5/20 | converged=False
+2026-12-12 03:08:33 | fedgnn.fed.server | INFO | server | round 298/300 | train_loss=0.1575 | val_ap=0.3727 | best_val_ap=0.3749 @ round 292 | patience=6/20 | converged=False
+2026-12-12 03:11:01 | fedgnn.fed.server | INFO | server | round 299/300 | train_loss=0.1570 | val_ap=0.3734 | best_val_ap=0.3749 @ round 292 | patience=7/20 | converged=False
+2026-12-12 03:13:29 | fedgnn.fed.server | INFO | server | round 300/300 | train_loss=0.1578 | val_ap=0.3729 | best_val_ap=0.3749 @ round 292 | patience=8/20 | converged=False
+2026-12-12 03:13:43 | fedgnn.train | INFO | completed: FedGCN_L2_GCN__seed46 | val_ap=0.3749 | test_ap=0.3250 | converged=False | 45858.07s
+2026-12-12 03:13:43 | fedgnn.train | INFO | matrix finished: 2 completed, 0 failed, out of 2.
+2026-12-12 03:13:43 | fedgnn.main | INFO | final analysis skipped (--skip-analysis). Run finished successfully.
