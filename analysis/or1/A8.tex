@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\caption{Leakage test (Gate 1), seed 42. The features or labels of the nodes of the stated periods are perturbed and the server and client weights of every round are compared with those of an unperturbed run. Identical weights over all compared rounds pass the test; the control, which perturbs training-period nodes, must change the trajectory}
+\label{tab:A8}
+\centering
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllrlll@{}}
+\toprule
+Method & Protocol & Nodes perturbed & Rounds & Weights identical & PyTorch & Threads\\
+\midrule
+FedAvg & N & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedAvg & R & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedGCN & N & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedGCN & R & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedGCN & R & training period (control) & 20 & no, from round 1 & 2.14.1+cpu & 4\\
+FedGTA & N & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedGTA & N & training period (control) & 20 & no, from round 1 & 2.14.1+cpu & 4\\
+FedGTA & R & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedGTA & R & training period (control) & 20 & no, from round 1 & 2.14.1+cpu & 4\\
+FedSpray & N & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedSpray & N & training period (control) & 20 & no, from round 1 & 2.14.1+cpu & 4\\
+FedSpray & R & validation and test periods & 20 & yes & 2.14.1+cpu & 4\\
+FedSpray & R & training period (control) & 20 & no, from round 1 & 2.14.1+cpu & 4\\
+FedSage+ & N & validation and test periods & 20 & yes & 2.15.0+cu132 & 2\\
+FedSage+ & N & training period (control) & 20 & no, from round 1 & 2.15.0+cu132 & 2\\
+FedSage+ & R & validation and test periods & 20 & yes & 2.14.1+cpu & 8\\
+FedSage+ & R & training period (control) & 20 & no, from round 1 & 2.14.1+cpu & 8\\
+\botrule
+\end{tabular}
+\end{table}

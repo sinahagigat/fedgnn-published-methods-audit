@@ -1,0 +1,44 @@
+FedSage+ against OpenFGL (/home/claude/ext/OpenFGL), Cora, 3 clients, seed 0, torch 2.15.0+cu132
+client 0: 873 nodes, 742 after hiding
+  impaired graph: 0
+  impaired masks: 0
+  missing-neighbour counts and features: 0
+client 1: 909 nodes, 773 after hiding
+  impaired graph: 0
+  impaired masks: 0
+  missing-neighbour counts and features: 0
+client 2: 926 nodes, 787 after hiding
+  impaired graph: 0
+  impaired masks: 0
+  missing-neighbour counts and features: 0
+client 0, 5 NeighGen epochs, each from the same weights
+  most nodes with generated neighbours in an epoch: 44
+  loss: 2.09e-06
+  gradients: 6.65e-07
+client 1, 5 NeighGen epochs, each from the same weights
+  most nodes with generated neighbours in an epoch: 5
+  loss: 3.58e-07
+  gradients: 3.93e-07
+client 2, 5 NeighGen epochs, each from the same weights
+  most nodes with generated neighbours in an epoch: 0
+  loss: 0
+  gradients: 0
+client 0 filled graph: 3 generated nodes
+  filled graph: 0
+client 1 filled graph: 0 generated nodes
+  filled graph: 0
+client 2 filled graph: 0 generated nodes
+  filled graph: 0
+server
+  averaged classifier: 0
+client 0, 5 classifier epochs, each from the same weights
+  loss: 0
+  gradients: 0
+client 1, 5 classifier epochs, each from the same weights
+  loss: 0
+  gradients: 0
+client 2, 5 classifier epochs, each from the same weights
+  loss: 0
+  gradients: 0
+largest difference 2.09e-06, tolerance 1e-05
+RESULT: PASS

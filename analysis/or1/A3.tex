@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\caption{Global inference: test AP when the selected global model of FedAvg and of FedGCN scores every node on the full graph. Difference: FedGCN minus FedAvg with 95\% paired t-interval; Ahead: seeds on which FedGCN is ahead. Exploratory, not tested}
+\label{tab:A3}
+\centering
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Protocol & FedAvg & FedGCN & Difference [95\% CI] & Ahead\\
+\midrule
+N & 0.579 & 0.581 & +0.002 [$-$0.003, +0.007] & 12/20\\
+R & 0.544 & 0.581 & +0.037 [+0.019, +0.056] & 17/20\\
+NB & 0.252 & 0.339 & +0.087 [+0.076, +0.099] & 5/5\\
+\botrule
+\end{tabular}
+\end{table}

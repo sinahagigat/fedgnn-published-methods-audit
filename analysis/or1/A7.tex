@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\caption{Mean wall time per run, its ratio to FedAvg within the protocol, and the number of threads per run. Runs shared one workstation, so only ratios between runs with equal thread counts compare cost directly}
+\label{tab:A7}
+\centering
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Protocol & Method & Time per run & Ratio to FedAvg & Threads\\
+\midrule
+N & FedAvg & 6.0 min & 1.00 & 1\\
+N & FedGCN & 6.2 min & 1.04 & 1\\
+N & FedGTA & 6.6 min & 1.09 & 1\\
+N & FedSage+ & 9.9 min & 1.66 & 4\\
+N & FedSpray & 5.9 min & 0.99 & 1\\
+N & FedSpray (PyG init) & 4.6 min & 0.77 & 1\\
+\midrule
+R & FedAvg & 5.1 min & 1.00 & 1\\
+R & FedGCN & 25.9 min & 5.11 & 1\\
+R & FedGTA & 5.5 min & 1.10 & 1\\
+R & FedSage+ & 8.3 min & 1.63 & 4\\
+R & FedSpray & 5.1 min & 1.00 & 1\\
+R & FedSpray (PyG init) & 3.9 min & 0.78 & 1\\
+\midrule
+NB & FedAvg & 2.55 h & 1.00 & 6\\
+NB & FedGCN & 13.00 h & 5.09 & 8\\
+NB & FedGTA & 3.99 h & 1.56 & 2\\
+NB & FedSpray & 2.23 h & 0.87 & 2\\
+NB & FedSpray (PyG init) & 2.24 h & 0.88 & 2\\
+\botrule
+\end{tabular}
+\end{table}

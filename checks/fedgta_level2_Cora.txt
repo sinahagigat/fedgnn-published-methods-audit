@@ -1,0 +1,4 @@
+checks\fedgta_level2_Cora_port.json minus checks\fedgta_level2_Cora_official.json, 10 paired seeds
+  test_acc: official 0.8220 +- 0.0064, port 0.8222 +- 0.0111; mean difference +0.0002, 95% interval [-0.0081, +0.0085], limit +-0.01; within
+  test_ap: official 0.8723 +- 0.0091, port 0.8713 +- 0.0114; mean difference -0.0010, 95% interval [-0.0073, +0.0053], limit +-0.01; within
+RESULT: PASS

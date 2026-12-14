@@ -1,0 +1,36 @@
+FedSpray level 1, official commit 7e3d589b65d87d01d35896e57a3db59185f7206c, PubMed, seed 0, 3 clients, torch 2.14.1+cpu
+The official client loads the server classifier into its local classifier2; the port does the same.
+client 0: 701 reliable of 1754 nodes
+  reliable nodes: 0
+  weighted proxies (validation and test rows): 0
+  GNN distillation loss: 0
+  MLP distillation loss: 0
+  local class proxies: 0
+  all node proxies: 0
+  classifier2: 0
+  encoder, classifier: 0
+  GNN: 0
+client 1: 914 reliable of 2287 nodes
+  reliable nodes: 0
+  weighted proxies (validation and test rows): 0
+  GNN distillation loss: 0
+  MLP distillation loss: 0
+  local class proxies: 0
+  all node proxies: 0
+  classifier2: 0
+  encoder, classifier: 0
+  GNN: 0
+client 2: 560 reliable of 1401 nodes
+  reliable nodes: 0
+  weighted proxies (validation and test rows): 0
+  GNN distillation loss: 0
+  MLP distillation loss: 0
+  local class proxies: 0
+  all node proxies: 0
+  classifier2: 0
+  encoder, classifier: 0
+  GNN: 0
+server global encoder, classifier, classifier2: 0
+server global class proxies: 0
+largest difference 0, tolerance 1e-06
+RESULT: PASS

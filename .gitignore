@@ -1,0 +1,9 @@
+__pycache__/
+/data/
+/checkpoints/
+/logs/
+results/NB_smoke/
+configs/e4_NB_smoke.yaml
+lit/EMAILS.md
+analysis/edge_cut_gain.png
+results_weighted_sens/logs/*.err

@@ -1,0 +1,4 @@
+checks\fedgta_level2_PubMed_port.json minus checks\fedgta_level2_PubMed_official.json, 10 paired seeds
+  test_acc: official 0.8725 +- 0.0015, port 0.8726 +- 0.0014; mean difference +0.0002, 95% interval [-0.0016, +0.0019], limit +-0.01; within
+  test_ap: official 0.9315 +- 0.0005, port 0.9315 +- 0.0005; mean difference -0.0000, 95% interval [-0.0006, +0.0006], limit +-0.01; within
+RESULT: PASS

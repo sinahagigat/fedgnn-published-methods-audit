@@ -1,0 +1,12 @@
+FedGTA gate 2, level 1
+official code: github.com/xkLi-Allen/FedGTA, commit f8f6828
+torch 2.15.0+cu132
+
+Label propagation, moments, confidence and personalised aggregation (4 random clients):
+  origin/13/0.65: max |moment diff| 3.6e-08, max rel. confidence diff 9.1e-08, max |aggregated weight diff| 1.2e-07, clients accepted per receiver [4, 4, 4, 4]; ok
+  hybrid/6/0.5: max |moment diff| 4.2e-08, max rel. confidence diff 9.1e-08, max |aggregated weight diff| 1.2e-07, clients accepted per receiver [4, 4, 4, 4]; ok
+  origin/13/0.999: max |moment diff| 3.6e-08, max rel. confidence diff 9.1e-08, max |aggregated weight diff| 1.8e-07, clients accepted per receiver [1, 2, 2, 1]; ok
+GAMLP with the same weights:
+  GAMLP forward on all nodes: max |diff| 3.0e-07; ok
+  GAMLP forward on training nodes: max |diff| 2.1e-07; ok
+RESULT: PASS

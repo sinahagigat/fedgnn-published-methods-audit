@@ -1,0 +1,8 @@
+FedGCN_L0_GCN in ['results\\FGL0']
+  against FedAvg_GCN in ['..\\..\\results\\A1']
+seed 42: identical; arrays compared ['p_test_global', 'p_test_local', 'p_val_global', 'p_val_local', 'y_test', 'y_val']; test AP a=0.5449229050656256 b=0.5449229050656256; not in both records, not compared: ['p_test_global_es', 'es_best_round_idx', 'es_stop_round', 'test_metrics_es']
+seed 43: identical; arrays compared ['p_test_global', 'p_test_local', 'p_val_global', 'p_val_local', 'y_test', 'y_val']; test AP a=0.5039570396284301 b=0.5039570396284301; not in both records, not compared: ['es_best_round_idx', 'es_stop_round', 'test_metrics_es']
+seed 44: identical; arrays compared ['p_test_global', 'p_test_local', 'p_val_global', 'p_val_local', 'y_test', 'y_val']; test AP a=0.49695667830379514 b=0.49695667830379514; not in both records, not compared: ['p_test_global_es', 'es_best_round_idx', 'es_stop_round', 'test_metrics_es']
+seed 45: identical; arrays compared ['p_test_global', 'p_test_local', 'p_val_global', 'p_val_local', 'y_test', 'y_val']; test AP a=0.5213327600959895 b=0.5213327600959895; not in both records, not compared: ['p_test_global_es', 'es_best_round_idx', 'es_stop_round', 'test_metrics_es']
+seed 46: identical; arrays compared ['p_test_global', 'p_test_local', 'p_val_global', 'p_val_local', 'y_test', 'y_val']; test AP a=0.5460542360518408 b=0.5460542360518408; not in both records, not compared: ['es_best_round_idx', 'es_stop_round', 'test_metrics_es']
+RESULT: PASS, identical bit for bit

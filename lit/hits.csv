@@ -1,0 +1,23 @@
+venue,year,first_author,title,doi,queries
+ICDM,2022,Wang,GraphFL: A Federated Learning Framework for Semi-Supervised Node Classification on Graphs,10.1109/icdm54844.2022.00060,federated graph; federated node classification
+ICDM,2022,Liu,Temporal Knowledge Graph Reasoning via Time-Distributed Representation Learning,10.1109/icdm54844.2022.00038,distributed graph learning
+ICDM,2023,Cui,Equipping Federated Graph Neural Networks with Structure-aware Group Fairness,10.1109/icdm58522.2023.00111,federated graph; federated graph neural
+ICDM,2023,Wang,Federated Knowledge Graph Completion via Latent Embedding Sharing and Tensor Factorization,10.1109/icdm58522.2023.00175,federated graph
+ICDM,2024,Lu,FGLBA: Enabling Highly-Effective and Stealthy Backdoor Attack on Federated Graph Learning,10.1109/icdm59182.2024.00094,federated graph
+ICDM,2025,Cheng,EC-LDA: Label Distribution Inference Attack Against Federated Graph Learning with Embedding Compression,10.1109/icdm65498.2025.00023,federated graph
+ICDM,2025,Zhu,Federated Graph Out-of-Distribution Generalization via Representation Propagation and Scattering,10.1109/icdm65498.2025.00107,federated graph
+ICDMW,2023,Bourgerie,Fault Detection in Telecom Networks Using Bi-Level Federated Graph Neural Networks,10.1109/icdmw60847.2023.10449399,federated graph; federated graph neural
+ICDMW,2024,Gao,Fed-LDR: Federated Local Data-infused Graph Creation with Node-centric Model Refinement,10.1109/icdmw65004.2024.00105,federated graph
+TKDD,2023,Zhang,FedEgo: Privacy-preserving Personalized Federated Graph Learning with Ego-graphs,10.1145/3624017,federated graph
+TKDD,2024,Mai,FGTL: Federated Graph Transfer Learning for Node Classification,10.1145/3699962,federated graph; federated node classification
+TKDD,2025,Li,Subgraph Federated Learning with Information Bottleneck Constrained Generative Learning,10.1145/3737879,subgraph federated
+TKDD,2026,Pan,Towards Fair and Robust Graph Federated Learning via Incentive Mechanisms,10.1145/3820373,federated graph
+TKDE,2023,Wang,Automated Graph Neural Network Search Under Federated Learning Framework,10.1109/tkde.2023.3250264,federated graph; federated graph neural
+TKDE,2024,Pazho,A Survey of Graph-Based Deep Learning for Anomaly Detection in Distributed Systems,10.1109/tkde.2023.3282898,distributed graph learning
+TKDE,2024,Meng,FedEAN: Entity-Aware Adversarial Negative Sampling for Federated Knowledge Graph Reasoning,10.1109/tkde.2024.3464516,federated graph
+TKDE,2024,Yao,Is Sharing Neighbor Generator in Federated Graph Learning Safe?,10.1109/tkde.2024.3482448,federated graph
+TKDE,2024,Chen,PrivFusion: Privacy-Preserving Model Fusion via Decentralized Federated Graph Matching,10.1109/tkde.2024.3430819,federated graph
+TKDE,2025,Wang,Federated Graph Neural Networks With Equivalent Hypergraph Construction for Traffic Flow Prediction,10.1109/tkde.2025.3607895,federated graph; federated graph neural
+TKDE,2026,Zhang,MORTIS: Towards Multi-Modal and Multi-Scale Federated Knowledge Graph Completion,10.1109/tkde.2026.3689321,federated graph
+TKDE,2026,Gao,TEMPURA: Privacy-Preserving Federated Learning on Temporal Transaction Graphs,10.1109/tkde.2026.3734471,federated graph
+TKDE,2026,Tian,Toward Federated Learning of Deep Graph Neural Networks,10.1109/tkde.2026.3652029,federated graph; federated graph neural

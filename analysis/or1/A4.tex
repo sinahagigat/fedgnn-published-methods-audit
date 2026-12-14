@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\caption{FedSpray with its official initialization and with the PyTorch Geometric default initialization of the SAGE layers (exploratory, added after the main result), against FedAvg: per-client test AP, paired difference to FedAvg with 95\% t-interval, mean best validation AP and median round of the selected checkpoint}
+\label{tab:A4}
+\centering
+\scriptsize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llrrlrr@{}}
+\toprule
+Protocol & Method & Seeds & Test AP & Difference to FedAvg [95\% CI] & Best validation AP & Best round\\
+\midrule
+Elliptic, Louvain (N) & FedAvg & 20 & 0.579 & -- & 0.836 & 274\\
+ & FedSpray, official init & 20 & 0.166 & $-$0.413 [$-$0.425, $-$0.401] & 0.476 & 290.5\\
+ & FedSpray, PyG init & 20 & 0.368 & $-$0.212 [$-$0.236, $-$0.187] & 0.753 & 15\\
+\midrule
+Elliptic, random (R) & FedAvg & 20 & 0.530 & -- & 0.842 & 288.5\\
+ & FedSpray, official init & 20 & 0.189 & $-$0.341 [$-$0.355, $-$0.326] & 0.456 & 295.5\\
+ & FedSpray, PyG init & 20 & 0.348 & $-$0.182 [$-$0.208, $-$0.156] & 0.730 & 9\\
+\midrule
+AMLworld, banks (NB) & FedAvg & 5 & 0.215 & -- & 0.255 & 291\\
+ & FedSpray, official init & 5 & 0.069 & $-$0.146 [$-$0.156, $-$0.137] & 0.100 & 290\\
+ & FedSpray, PyG init & 5 & 0.194 & $-$0.021 [$-$0.030, $-$0.013] & 0.220 & 300\\
+\botrule
+\end{tabular}
+\end{table}

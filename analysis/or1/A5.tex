@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\caption{Class-weighted loss for FedSage+ and FedSpray on Elliptic (exploratory, run after the main results), twenty paired seeds. Unweighted: the runs of the main table; weighted: the same configuration with the class-weighted loss of FedAvg (positive-class weight capped at 50). Differences are paired by seed with 95\% t-intervals and counts of seeds ahead. The $p$-values come from exact Wilcoxon signed-rank tests with Holm correction over the three weighted runs within each protocol, separately for each of the two comparisons and separately from the Holm family of the main table. FedAvg AP: 0.579 on the Louvain partition (N) and 0.530 on the random partition (R)}
+\label{tab:A5}
+\centering
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrlrr@{}}
+\toprule
+Protocol & Method & \makecell[br]{AP,\\{}unweighted} & \makecell[br]{AP,\\{}weighted} & Difference [95\% CI] & Ahead & Holm $p$\\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Weighted minus FedAvg}}\\
+N & FedSage+ & 0.454 & 0.452 & $-$0.127 [$-$0.149, $-$0.106] & 0/20 & $<$0.0001\\
+ & FedSpray (official init) & 0.166 & 0.170 & $-$0.409 [$-$0.420, $-$0.399] & 0/20 & $<$0.0001\\
+ & FedSpray (PyG init) & 0.368 & 0.324 & $-$0.255 [$-$0.276, $-$0.233] & 0/20 & $<$0.0001\\
+\addlinespace
+R & FedSage+ & 0.526 & 0.487 & $-$0.043 [$-$0.063, $-$0.024] & 1/20 & 0.0006\\
+ & FedSpray (official init) & 0.189 & 0.194 & $-$0.336 [$-$0.351, $-$0.322] & 0/20 & $<$0.0001\\
+ & FedSpray (PyG init) & 0.348 & 0.284 & $-$0.246 [$-$0.266, $-$0.226] & 0/20 & $<$0.0001\\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Weighted minus unweighted}}\\
+N & FedSage+ & & & $-$0.0019 [$-$0.0232, $+$0.0194] & 9/20 & 0.9048\\
+ & FedSpray (official init) & & & $+$0.0037 [$-$0.0021, $+$0.0094] & 12/20 & 0.9048\\
+ & FedSpray (PyG init) & & & $-$0.0434 [$-$0.0592, $-$0.0275] & 1/20 & 0.0006\\
+\addlinespace
+R & FedSage+ & & & $-$0.0397 [$-$0.0478, $-$0.0315] & 0/20 & $<$0.0001\\
+ & FedSpray (official init) & & & $+$0.0041 [$-$0.0004, $+$0.0086] & 13/20 & 0.0583\\
+ & FedSpray (PyG init) & & & $-$0.0637 [$-$0.0807, $-$0.0467] & 0/20 & $<$0.0001\\
+\botrule
+\end{tabular}
+\end{table}

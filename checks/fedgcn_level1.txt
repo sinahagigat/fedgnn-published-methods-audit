@@ -1,0 +1,22 @@
+FedGCN gate 2, level 1
+official code: github.com/yh-yao/FedGCN, commit 378438d (src/utils.py)
+torch_sparse: not installed; a stand-in holding row and col was used
+torch 2.15.0+cu132
+
+Part 1, port against the official get_in_comm_indexes (30-node graph, 3 clients):
+  L=0 client 0: 10 nodes, same=True; 18 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=0 client 1: 6 nodes, same=True; 4 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=0 client 2: 14 nodes, same=True; 28 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=1 client 0: 22 nodes, same=True; 70 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=1 client 1: 17 nodes, same=True; 40 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=1 client 2: 27 nodes, same=True; 84 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=2 client 0: 29 nodes, same=True; 102 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=2 client 1: 27 nodes, same=True; 96 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+  L=2 client 2: 30 nodes, same=True; 102 arcs, same=True; training nodes same=True; max |norm diff| 0.0e+00; max |first-layer diff| 0.0e+00; ok
+Part 1: PASS
+
+Part 2, official subgraph-local normalisation against the protocol's full-graph normalisation, L = 2:
+  30-node graph, 3 clients: 30 own nodes, 56 received nodes in all; own nodes whose output differs by more than 1e-06: 5 (16.67%), max |diff| 1.515e-01; FAIL
+  Elliptic, protocol A/N partition, seed 42: 46564 own nodes, 1727 received nodes in all; own nodes whose output differs by more than 1e-06: 91 (0.20%), max |diff| 9.799e+00; FAIL
+  Elliptic, protocol R partition, seed 42: 46564 own nodes, 155459 received nodes in all; own nodes whose output differs by more than 1e-06: 21818 (46.86%), max |diff| 4.843e+01; FAIL
+Part 2: FAIL

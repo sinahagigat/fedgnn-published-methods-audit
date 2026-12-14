@@ -1,0 +1,9 @@
+edge cut N: mean 0.17% range [0.09, 0.20]
+edge cut R: mean 90.06% range [89.88, 90.26]
+edge cut NB: mean 88.45% range [88.35, 88.51]
+NB gap closure by FedGCN: mean 76.4% range 69.4-79.4%
+NB centralized minus FedGCN: 0.0377 [0.0301, 0.0453], FedGCN below on 5/5 seeds
+R FedGCN minus centralized GCN (Elliptic, protocol D records): 0.0115 [0.0033, 0.0197], ahead 16/20
+N FedSpray_PyGInit median selected round 15 (range 4-21)
+R FedSpray_PyGInit median selected round 9 (range 2-14)
+FedAvg of the earlier experiments on N (FED-PUB comparison): 0.5797

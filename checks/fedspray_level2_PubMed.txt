@@ -1,0 +1,4 @@
+checks\fedspray_level2_PubMed_port.json minus checks\fedspray_level2_PubMed_official.json, 10 paired seeds
+  test_acc: official 0.8755 +- 0.0047, port 0.8755 +- 0.0047; mean difference +0.0000, 95% interval [+0.0000, +0.0000], limit +-0.01; within
+  test_ap: official 0.9221 +- 0.0050, port 0.9221 +- 0.0050; mean difference +0.0000, 95% interval [+0.0000, +0.0000], limit +-0.01; within
+RESULT: PASS
